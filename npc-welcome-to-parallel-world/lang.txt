@@ -1,0 +1,1464 @@
+[1] Chào mừng đến với thế giới khác
+[2] Quỷ súc
+[3] Vật lý
+[4] Hỏa
+[5] Băng
+[6] Lôi
+[7] Thủy
+[8] Thổ
+[9] Phong
+[10] Quang
+[11] Ám
+[12] Ma pháp
+[13] Đòn chí mạng
+[14] Dao găm
+[15] Kiếm
+[16] Roi gai
+[17] Rìu
+[18] Chùy
+[19] Gậy
+[20] Cung
+[21] Nỏ
+[22] Súng
+[23] Vuốt
+[24] Găng tay
+[25] Giáo
+[26] Giáp thường
+[27] Giáp phép
+[28] Giáp nhẹ
+[29] Giáp nặng
+[30] Khiên nhỏ
+[31] Khiên lớn
+[32] Vũ khí
+[33] Khiên
+[34] Đầu
+[35] Thân
+[36] Phụ kiện
+[37] Cấp
+[38] Cấp
+[39] HP
+[40] HP
+[41] MP
+[42] MP
+[43] TP
+[44] TP
+[45] Điểm kinh nghiệm
+[46] EXP
+[47] Chiến đấu
+[48] Bỏ chạy
+[49] Tấn công
+[50] Phòng thủ
+[51] Vật phẩm
+[52] Kỹ năng
+[53] Trang bị
+[54] Trạng thái
+[55] Sắp xếp
+[56] Lưu
+[57] Kết thúc
+[58] Tùy chọn
+[59] Vũ khí
+[60] Giáp
+[61] Vật quan trọng
+[62] Trang bị
+[63] Trang bị mạnh nhất
+[64] Gỡ tất cả
+[65] Chơi mới
+[66] Tiếp tục
+[67] Về màn hình chính
+[68] Thoát
+[69] Mua
+[70] Bán
+[71] MaxHP
+[72] MaxMP
+[73] ATK
+[74] DEF
+[75] MAT
+[76] MDF
+[77] AGI
+[78] LUK
+[79] Độ chính xác
+[80] Tỷ lệ né
+[81] Không có tác dụng với %1!
+[82] %1 nhận %2 sát thương!
+[83] %1 bị %3 cướp mất %2!
+[84] %1%2 tăng %3!
+[85] %2 giảm %3!
+[86] %1 không bị sát thương!
+[87] Trượt! %1 không bị sát thương!
+[88] %2 của %1 hồi phục %3!
+[89] Luôn chạy nhanh
+[90] Âm lượng BGM
+[91] Âm lượng BGS
+[92] %1%2 tăng lên!
+[93] %1%2 đã trở lại bình thường!
+[94] Ghi nhớ lệnh
+[95] %1 phản đòn!
+[96] Đòn đau! !
+[97] Đòn trí mạng! !
+[98] %2 của %1 giảm xuống!
+[99] %1 đã thua trận.
+[100] %1 xuất hiện!
+[101] Gây %2 sát thương lên %1!
+[102] Nhận %2 %3 của %1!
+[103] %1%2 tăng %3!
+[104] %2 giảm %3!
+[105] Không thể gây sát thương lên %1!
+[106] Trượt! Không thể gây sát thương lên %1!
+[107] %2 của %1 hồi phục %3!
+[108] Nhưng không thể chạy thoát!
+[109] %1 đã bỏ chạy!
+[110] %1 đã tấn công!
+[111] Cần thêm %1 để lên cấp
+[112] %1 hiện tại
+[113] Tệp
+[114] %1 đã lên %2%3!
+[115] Tải tệp nào?
+[116] %1 đã kháng phép!
+[117] %1 đã phản phép!
+[118] Âm lượng ME
+[119] Nhận %2 %1!
+[120] Nhận được %1 \G!
+[121] Nhận được %1!
+[122] Học được %1!
+[123] %1 người
+[124] Số lượng sở hữu
+[125] %1 ra tay trước!
+[126] Lưu vào tệp nào?
+[127] Âm lượng SE
+[128] %1 đã che chắn %2!
+[129] %1 đã bị đánh úp!
+[130] %1 dùng %2!
+[131] %1 thắng!
+[132] bạn
+[133] gọn gàng
+[134] Chiến binh
+[135] Pháp sư
+[136] Sư tăng
+[137] Dơi
+[138] Slime
+[139] Orc
+[140] Minotaur
+[141] Thuốc hồi
+[142] Nước phép
+[143] Thảo dược kích thích
+[144] Kích thích
+[145] tấn công
+[146] Tấn công!
+[147] phòng thủ
+[148] Đang tự phòng thủ.
+[149] Đánh liên tục
+[150] Tấn công!
+[151] Đánh hai lần
+[152] Tấn công!
+[153] Đánh ba lần
+[154] Tấn công!
+[155] bỏ chạy
+[156] Đã bỏ chạy.
+[157] Xem tình hình
+[158] Đang quan sát tình hình.
+[159] Trị thương
+[160] Niệm %1!
+[161] lửa
+[162] Niệm %1!
+[163] tia lửa
+[164] Niệm %1!
+[165] kiếm
+[166] rìu
+[167] gậy
+[168] cung
+[169] khiên
+[170] mũ
+[171] Áo
+[172] nhẫn
+[173] Không thể chiến đấu
+[174] Gục ngã!
+[175] Bị hạ!
+[176] Đứng dậy!
+[177] phòng thủ
+[178] Bất tử
+[179] độc
+[180] Bị trúng độc!
+[181] Trúng độc!
+[182] Độc đã tan!
+[183] bóng tối
+[184] Bị nhốt trong bóng tối!
+[185] Nhốt trong bóng tối!
+[186] Bóng tối đã tan!
+[187] câm lặng
+[188] Bị câm lặng!
+[189] Câm lặng!
+[190] Câm lặng đã được giải!
+[191] Cuồng nộ
+[192] Phát cuồng!
+[193] Nổi điên!
+[194] Đã trở lại bình thường!
+[195] Hỗn loạn
+[196] Bị hỗn loạn!
+[197] Hỗn loạn!
+[198] Đã trở lại bình thường!
+[199] Mê hoặc
+[200] Bị mê hoặc!
+[201] Bị mê hoặc!
+[202] Đã trở lại bình thường!
+[203] ngủ
+[204] Đã ngủ!
+[205] Đã đưa vào giấc ngủ!
+[206] Đang ngủ.
+[207] Tỉnh dậy!
+[208] Bạn⤦"Cô không phiền nếu ta làm chuyện này chứ!?"
+[209] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[210] Bạn⤦(Ta biết mà…!)
+[211] Bạn⤦(Vậy thì khỏi phải nể nang…!)
+[212] Cô gái trong làng⤦"…!"
+[213] Bạn⤦"Wah! Chặt quá…!⤦Ướt sũng hết rồi, đúng không!?"
+[214] Bạn⤦"Ta nghĩ cô thật sự mong ta⤦cưỡng hiếp cô lắm rồi, phải không!?"
+[215] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[216] Bạn⤦(….thôi, sao cũng được…)
+[217] Bạn⤦(Cô nghĩ gì mặc cô, ta sẽ cứ làm thế này⤦cho tới khi thỏa mãn,⤦ta sẽ bắt cô cho ta dùng cái lỗ nhỏ đó!)
+[218] Bạn⤦"Nhìn đi! Ta vào tận tử cung rồi, và⤦âm đạo cô đang siết ta chặt lắm!"
+[219] Cô gái trong làng⤦"Này! Chào mừng lữ khách….!⤦Đây là a..Artoda..⤦làng…ha…"
+[220] Bạn⤦"Đến lúc bị cái pít-tông này đâm⤦mà cô vẫn không quên nhiệm vụ của mình!"
+[221] Bạn⤦"Hay là cô đã quen với chuyện này rồi?"
+[222] Bạn⤦"Bình thường cô để người trong làng chơi⤦cái âm đạo này, đúng không.⤦Đồ dâm nữ!"
+[223] Cô gái trong làng⤦"Chào mừng lữ khách!...⤦Ơ..a a…a a a..ha a..a a⤦Ơ…ơ ơ…đây…là…a a..rất….
+[224] Bạn⤦"Im đi! Ai quan tâm cái làng tên gì!⤦Tập trung vào dương vật đi!"
+[225] Cô gái trong làng⤦"A..ya..ha..a…⤦A..ha a…yô..chào mừng lữ khách..⤦Ha a a…!!"
+[226] Bạn⤦"Cô vẫn chưa hiểu à?!⤦Ta phải dùng dương vật dạy dỗ cô thêm mới được!"
+[227] Cô gái trong làng⤦"Ya! A a a! Ơ ơ ơ! Ơ!! A⤦A a a…nó…sướng….quá…hiiii!!"
+[228] Bạn⤦"Khụ! …Này…ta sắp bắn tung trong này…!⤦Siết âm đạo đi…!"
+[229] Cô gái trong làng⤦"Hiiii…!?"
+[230] Bạn⤦"…Ha a…ha a…hừ ừ…"
+[231] Cô gái trong làng⤦"Chào…mừng…lữ khách….⤦Đây là A…Artoda…làng…"
+[232] Bạn⤦(…Dù ta có cưỡng hiếp cô ta bao nhiêu,⤦cô ta cũng không kêu ca một tiếng…)
+[233] Độ dã man tăng 1!
+[234] Bạn⤦"Hì hì hì…cô chuẩn bị cái âm đạo này⤦kỹ thật đấy?⤦Đúng như ta mong…ta sẽ bơm cô tơi bời!"
+[235] Cô gái trong làng⤦"A a a a!! Chào…chào mừng!!"
+[236] Bạn⤦(Cô ta ngày càng dâm…)
+[237] Cô gái trong làng⤦"Ơ…Ơ ơ ơ ơ!⤦Chào mừng ngài Dương vật! Đến với âm đạo đi!"
+[238] Bạn⤦"Hả!?"
+[239] Cô gái trong làng⤦"Âm đạo! Làng Âm đạo! Ha ha ha!"
+[240] Bạn⤦(Gì? Cô vừa lên đỉnh à?)
+[241] Bạn⤦(Thôi…sao cũng được…cô làm cái lỗ cũng tạm)
+[242] Cô gái trong làng⤦"Ơ ơ!! Sâu hơn…sâu quá…hiii!⤦Ta không chịu nổi….!!"
+[243] Cô gái trong làng⤦"Nữa! Nữa đi! Làm ơn!"
+[244] Bạn⤦"Vậy là ngoài việc giới thiệu cái làng ra,⤦cô cũng biết làm chuyện khác?"
+[245] Cô gái trong làng⤦"Hì! Hì!⤦Sướng quá nên ta quên mất!"
+[246] Cô gái trong làng⤦"Ta muốn làm cho nó sướng hơn!⤦Thổi dương vật của ngài lên đi!⤦Bắn thật nhiều vào trong ta!"
+[247] Bạn⤦"Cái cách cô xin được bắn tinh tiến bộ ghê nhỉ?⤦Chắc cô cũng làm thế với khối gã⤦ngoài ta, đúng không?"
+[248] Cô gái trong làng⤦"Không có! Ta chỉ biết dương vật của⤦lữ khách thôi! A…ta sắp ra…a a⤦Nếu ta siết dương vật của ngài thì nó sẽ bắn….hừ!"
+[249] Bạn⤦"Hừ!....cô siết chặt thế…!!⤦Ta sắp ra…!"
+[250] Cô gái trong làng⤦"Hừ..a a a hiiii…⤦Tinh dịch…tinh dịch tới rồi!!!"
+[251] Cô gái trong làng⤦"Hì..hì..⤦Dương vật của lữ khách…⤦sướng quá…!"
+[252] Cô gái trong làng⤦"Chào mừng, ngài Dương vật….!Đây, ngài cứ đút vào⤦và bắn tinh vào trong. Đây là⤦làng của những cái âm đạo dâm đãng..hiiii…"
+[253] Cô gái trong làng⤦"Ngài đang dùng ta để giải tỏa⤦sinh lý, đúng không…"
+[254] Độ dã man tăng 1!
+[255] Bạn⤦"Hiii…dễ thương quá…⤦Ta cứ thế mà đút dương vật vào vậy!"
+[256] Công chúa⤦"Mẫu thân..à không, thưa điện hạ⤦thần cứ nghe nói rằng ngày trước người đã có⤦một phen giao chiến với ma vương"
+[257] Bạn⤦"Cô muốn nói về mẫu thân mình trong lúc⤦bị kẻ lạ cưỡng hiếp à?⤦Đúng là công chúa có khác! Tinh thần cô mạnh thật!"
+[258] Công chúa⤦"Quân ma vương không chỉ xâm lược⤦nước ta mà còn tràn sang⤦các làng lân cận.
+[259] Công chúa⤦"Chúng ta không thể nào để chúng⤦tiếp tục làm những chuyện khủng khiếp đó!"
+[260] Bạn⤦"Bị đâm mà cô vẫn diễn thuyết hùng hồn thế…⤦Công chúa, cô dễ thương quá!"
+[261] Công chúa⤦"Chúng ta sẽ bảo vệ đất nước mình bằng chính⤦đôi tay mình. Nói cách khác, dù ta có⤦phải xông đi tấn công
+[262] Bạn⤦"A a a…khi cô bật ra cái giọng to như thế,⤦nó dội thẳng vào dương vật ta và sướng thật…!"
+[263] Công chúa⤦"Vì lẽ đó,⤦ta cần ngươi giúp ta!"
+[264] Bạn⤦"Bụng cô căng cứng thật đấy…⤦Được…đó mới đúng là siết!"
+[265] Công chúa⤦"Quân đội nước ta có vài ngàn binh lính⤦được huấn luyện. Kể cả không tính⤦dân binh bảo vệ thị trấn,
+[266] Công chúa⤦"Chúng ta sẽ phòng thủ vững chắc⤦trước các đợt tấn công của chúng,⤦ngươi có thể lẻn ra sau lưng quân địch
+[267] Công chúa⤦"…tất nhiên rồi, đi với ta"
+[268] Bạn⤦"Trước khi bị ma vương xâm lược,⤦âm đạo cô đang bị kẻ lạ xâm lược,⤦đúng không?"
+[269] Công chúa⤦"Chúng ta nhất định sẽ⤦đẩy lùi các đợt tấn công của ma vương!"
+[270] Bạn⤦"Wah! Cô siết giỏi thật…!⤦Dương vật ta bị vặn xoắn luôn….!!"
+[271] Công chúa⤦"Ư ư ư!!"
+[272] Bạn⤦"A a….bị siết sướng thật đấy…⤦Thịt âm đạo cô đang quấn chặt lấy ta…"
+[273] Bạn⤦"Đúng là công chúa. Cô là⤦bảo vật quốc gia thật sự…"
+[274] Bạn⤦"Lần sau cũng để ta thưởng thức cô nhé"
+[275] Độ dã man tăng 1!
+[276] Bạn⤦"Mặt cô vẫn dễ thương như thường…cứ để ta…"
+[277] Công chúa⤦"Ư…mẫu thân ta..⤦..không, thưa điện hạ..a…⤦thần cứ nghe nói ngày trước người đã có⤦một phen giao chiến với ma vương"
+[278] Bạn⤦"Lại nói về mẫu thân nữa à?⤦Ta nghĩ cô thích nói chuyện đó trong lúc⤦bị dày vò lắm?"
+[279] Công chúa⤦"A…quân của ma vương..a a…hừ…hừ…⤦Không chỉ nước ta…"
+[280] Công chúa⤦"A a! Ngay cả làng bên cạnh…ơ ơ ơ…⤦Thần nghe nói…chúng đang bị xâm lược…"
+[281] Công chúa⤦"Chúng ta không thể nào để chúng⤦tiếp tục làm những chuyện khủng khiếp đó!"
+[282] Bạn⤦"Đang bị làm tình mà công chúa vẫn là⤦công chúa. Giỏi thật"
+[283] Bạn⤦"Cô đáng để bị dày vò!"
+[284] Công chúa⤦"Ta sẽ bảo vệ đất nước mình bằng⤦chính đôi tay này"
+[285] Công chúa⤦"Nói cách khác, ta sẽ tự mình phát⤦động tấn công nhưng..! Ta sẽ bằng cách nào đó⤦chặn đứng sự tàn bạo của ma vương…!"
+[286] Bạn⤦"Mỗi cú đâm cô đều có vẻ sướng.⤦Một công chúa mà lần nào cũng bật ra⤦giọng điệu ỉ ôi như thế⤦liệu có làm được không?"
+[287] Công chúa⤦"Vì lẽ đó,⤦ta cần ngươi giúp ta!"
+[288] Bạn⤦"Xin lỗi, ta chỉ cho cô mượn dương vật thôi.⤦Dù sao đã tới nước này, cô nhớ mà⤦tận hưởng cho đã"
+[289] Công chúa⤦"Quân đội nước ta có vài ngàn binh lính⤦được huấn luyện. ⤦.."
+[290] Công chúa⤦Kể cả không tính dân binh bảo vệ⤦thị trấn, thế cũng đủ để chống lại⤦quân ma vương!"
+[291] Công chúa⤦"Đây…nhìn này…a a "Chúng ta sẽ phòng thủ⤦vững chắc trước các đợt tấn công của chúng,"
+[292] Công chúa⤦"Ha...để ngươi có thể lẻn ra sau lưng quân địch⤦và nhắm vào việc dập tắt các đợt tấn công… Đó là⤦việc ta muốn ngươi làm…tất nhiên rồi, với
+[293] Bạn⤦"Âm đạo cô bị đập nhiều tới mức⤦mất hết tỉnh táo rồi, đúng không? Cái mặt dễ thương⤦này là mặt dễ thương của một con đĩ đang động dục?"
+[294] Công chúa⤦"Nh..nhất định bằng chính đôi tay này…⤦Ta sẽ đập tan âm mưu của ma vương!"
+[295] Bạn⤦"A a…âm đạo của công chúa là nhất…⤦Ta sẽ gieo hạt giống vào cô ngay đây…!"
+[296] Công chúa⤦"A a a!!"
+[297] Bạn⤦"A..vẫn bị siết…dù cô là⤦công chúa,⤦âm đạo cô vẫn có cơn đói dâm đãng…"
+[298] Bạn⤦"…Cô vẫn cứ tận hưởng đi"
+[299] Độ dã man tăng 1!
+[300] Công chúa⤦"…hừ…!"
+[301] Bạn⤦"Cô biết chuyện gì sắp xảy ra với mình rồi, đúng không?⤦Ta thích những cái âm đạo biết mình đang làm gì!"
+[302] Công chúa⤦"Mẫu thân..à không, thưa điện hạ⤦thần cứ nghe nói rằng ngày trước người đã có⤦một phen giao chiến với⤦ma vương"
+[303] Bạn⤦"Gì? Mẫu thân đánh nhau với dương vật?"
+[304] Công chúa⤦"Ha! Đội quân dương vật không chỉ tấn công hạ bộ⤦chúng ta,⤦mà còn tấn công cả những cái âm đạo dâm đãng của người khác.⤦Thần nghe thế…"
+[305] Công chúa⤦"Chúng ta không thể nào để chúng⤦tiếp tục làm những chuyện khủng khiếp đó!"
+[306] Bạn⤦"Hử? Cô đang nói chúng ta không được dày vò⤦những cái âm đạo khác?⤦Ý cô là gì?"
+[307] Công chúa⤦"Ta sẽ bảo vệ những cái âm đạo trên mảnh đất này⤦bằng chính đôi tay mình.⤦Nói cách khác, chúng ta có âm đạo, và
+[308] Bạn⤦"Ha ha ha! Vậy ý cô là ta⤦không được dùng âm đạo của người khác?"
+[309] Công chúa⤦"Đúng….⤦Ngươi chỉ được đâm vào hạ bộ của ta thôi..!"
+[310] Bạn⤦"Ta vui thật đấy, cô đã trở thành con dâm nữ⤦mê dương vật tới mức này!"
+[311] Công chúa⤦"Quân đội nước ta có vài ngàn binh lính⤦được huấn luyện"
+[312] Công chúa⤦"Không ai có dương vật tuyệt vời như ngươi.⤦Đáng kinh ngạc…"
+[313] Công chúa⤦"Nó tốt hơn hẳn mọi món⤦đồ chơi ta mua được ở khu chợ.⤦Tốt hơn nhiều!"
+[314] Công chúa⤦"Ngươi muốn bao nhiêu lần ta cũng dùng âm đạo siết nó!"
+[315] Công chúa⤦"Ngươi chỉ được dùng âm đạo của ta thôi. Ta muốn là⤦mục tiêu duy nhất của cái⤦dương vật đáng yêu này…"
+[316] Công chúa⤦"Tất nhiên rồi, cùng với ta..⤦khi ngươi xuất tinh…phải là cùng với ta..!"
+[317] Bạn⤦"Nếu ta xuất tinh trong cô, cô có thể có thai.⤦Được chứ?"
+[318] Công chúa⤦"Nhất định rồi, trong tử cung này…⤦Ta sẽ chứa đứa con của ngươi!"
+[319] Bạn⤦"Được thôi, ta sẽ làm cho cô có thai,⤦đồ dâm nữ!!"
+[320] Công chúa⤦"A a a…cái âm đạo điên loạn của ta sắp xuất tinh⤦theo nhịp dương vật ngươi…!!"
+[321] Bạn⤦"A a…ta biết tử cung ta đang liếm lấy⤦tinh dịch của ngươi…⤦Nó đang mút từ đầu dương vật ngươi"
+[322] Bạn⤦"Dâm thế này thì việc nối dõi⤦chắc không thành vấn đề"
+[323] Độ dã man tăng 1!
+[324] Bạn⤦"Ơ ơ! Gợi cảm thế này thì ăn chắc rồi!⤦Cứ để ta…!"
+[325] Cô hầu⤦"A a a…đây rồi…"
+[326] Bạn⤦"Hông thì đang bị đập, sao⤦cô vẫn thản nhiên pha trà thế!"
+[327] Bạn⤦"Tập trung vào âm đạo của cô đi!"
+[328] Bạn⤦"A…nếm đi…⤦Cô tiếp nhận dương vật dễ dàng thế thì⤦chỉ là một con lợn nái thôi"
+[329] Bạn⤦"Mặt thì dễ thương thế,⤦mà vẫn chỉ giỡn chơi thôi, đúng không?"
+[330] Bạn⤦"Âm đạo cô ướt sũng…⤦Chắc cô chẳng cần biết là ai, chỉ muốn⤦được đập thôi?⤦Dâm quá!"
+[331] Cô hầu⤦"Thành thật xin lỗi quý khách…⤦Có vẻ ta đã làm đổ gì đó…"
+[332] Bạn⤦"…Cái gì thế? Cô thật sự lơ ta à?"
+[333] Bạn⤦"Cái đầu dương vật của ta, tử cung⤦đang mút nó vào…"
+[334] Bạn⤦"Cái đéo gì thế? Cơ thể cô đang thèm tinh dịch,⤦cô đúng là con đĩ thật sự….!"
+[335] Bạn⤦"Vậy thì ta…⤦sẽ cứ bắn tinh dịch vào trong âm đạo cô!"
+[336] Bạn⤦"Wahhh!!"
+[337] Cô hầu⤦"Hừ..!?"
+[338] Cô hầu⤦"…Xin lỗi quý khách. Ta sẽ lau ngay⤦và mang thêm⤦trà cho ngài…"
+[339] Bạn⤦"A…đây rồi…⤦…cô vẫn giữ cái vẻ mặt tỉnh bơ ấy…"
+[340] Độ dã man tăng 1!
+[341] Bạn⤦"Khoan đã…lại không mặc quần nữa à?..."
+[342] Bạn⤦"Ta sẽ xơi thêm hiệp nữa cái âm đạo⤦dâm đãng của cô!"
+[343] Cô hầu⤦"A a..không…a a a….ngay chỗ này…!"
+[344] Bạn⤦"Gì!? Ha! Ha! Rõ ràng cô rất thích cái⤦cảm giác dương vật ở trong người!"
+[345] Bạn⤦"Dồn sự chú ý vào âm đạo của cô nhiều hơn đi!"
+[346] Cô hầu⤦"Khụ! Hừ!...Ư…a a…⤦Ta làm đổ…trà….rồi….!"
+[347] Bạn⤦"Đổ thì kệ.⤦Lau đi rồi rót thêm!"
+[348] Bạn⤦"Thay vì lo chuyện đó,⤦có thứ mà một con đĩ như cô phải chú ý⤦hơn? Nhìn đây"
+[349] Bạn⤦"Một con hầu lợn đĩ phải giống lợn⤦đĩ hơn chứ!⤦Nói cảm ơn dương vật đi!"
+[350] Cô hầu⤦"Thành thật xin lỗi quý khách…!⤦Ta..có vẻ..đã…làm đổ…⤦nó….!"
+[351] Bạn⤦"Cô vẫn cố chịu đựng thế này à..⤦Ta nên khen cô mới phải"
+[352] Bạn⤦"Nhưng…kẻ không biết bày tỏ lòng biết ơn⤦với dương vật⤦thì không được khen ngợi gì đâu"
+[353] Cô hầu⤦"Hì…hì…nào..a a a..a a⤦Hừ…ư ư…! Ta nói rồi!"
+[354] Bạn⤦"Gì? Cái gì?"
+[355] Cô hầu⤦"Cảm ơn…cảm ơn dương vật…"
+[356] Bạn⤦"Ta đã hứa rồi thì phải giữ chứ.⤦Ta sẽ ban ân huệ gieo hạt giống⤦vào âm đạo cô!"
+[357] Cô hầu⤦"Hừ…!"
+[358] Cô hầu⤦"Ha a…a a..ha a…⤦…Xin lỗi quý khách…Ta sẽ"
+[359] Cô hầu⤦Lau ngay⤦và mang thêm⤦trà cho ngài…"
+[360] Bạn⤦"…haha..được rồi…"
+[361] Bạn⤦"Cô nên thật thà hơn…"
+[362] Độ dã man tăng 1!
+[363] Bạn⤦"Âm đạo cô ướt sũng.⤦Hay đó là tinh dịch của ta/⤦Cô giữ nó trong âm đạo một cách trìu mến, đúng không?"
+[364] Bạn⤦"Được! Ta sẽ nạp thêm tinh dịch tươi cho cô!"
+[365] Cô hầu⤦"Wah…a a a…⤦Không…a a….âm đạo của ta…!"
+[366] Bạn⤦"Hì hì! Cô có được sửa sang bao nhiêu đi nữa,⤦bị dày vò nhiều lần thì⤦cũng không chịu nổi, đúng không!?"
+[367] Bạn⤦"Này! Đây là con dương vật trần mà cô thích đây!"
+[368] Cô hầu⤦"A a…ta có vẻ đã làm đổ…⤦…a a…trà….rồi….!"
+[369] Bạn⤦"Cô vẫn lo về trà à?⤦Cô đúng là một cô hầu giỏi!"
+[370] Bạn⤦"Nhưng thứ cô nên lo⤦không phải trà,⤦mà là ta!"
+[371] Cô hầu⤦"Ơ ngài không cần đập mạnh thế.⤦Ta có vẻ…! Đã làm đổ…⤦trà rồi!"
+[372] Bạn⤦"Ta đã bảo rồi! Đồ lợn nái mê dương vật⤦Cô phải hành xử giống lợn nái hơn"
+[373] Cô hầu⤦"Thành thật xin lỗi ngài Dương vật!⤦Hừ! Hừ! Lợn âm đạo!"
+[374] Cô hầu⤦"Quý khách! Ta xin lỗi!⤦Quý khách!! Nhưng quý khách ơi, dương vật ta thích…ta thích…dương vật!"
+[375] Bạn⤦"Khỉ thật..vừa thú nhận xong…⤦Cô siết âm đạo chặt thế…!"
+[376] Bạn⤦"Cô thèm tinh dịch của ta tới vậy à!"
+[377] Cô hầu⤦"Có! Ta muốn nước dương vật của ngài sục sạo trong âm đạo ta!⤦Trong cái âm đạo hầu của ta,⤦làm ta có thai đi!"
+[378] Bạn⤦"Chà, vậy thì hết cách rồi…"
+[379] Bạn⤦"Siết chặt đi…đúng rồi…như thế…!"
+[380] Cô hầu⤦"Hừ! Tới rồi…cái dương vật nóng ấy,⤦cho ta thật nhiều tinh dịch…..⤦A a a…hì…hì…!"
+[381] Bạn⤦"…haha..được rồi…"
+[382] Cô hầu⤦"Ha a…a a..ha a…⤦"Th..thành thật xin lỗi…quý khách…"
+[383] Cô hầu⤦"Giờ là….trà sữa….⤦Được không ạ?"
+[384] Độ dã man tăng 1!
+[385] Bà chủ quán trọ⤦"Cậu có thể trọ ở đây…"
+[386] Bà chủ quán trọ⤦"Hô!?"
+[387] Bạn⤦"A…đúng như vẻ ngoài,⤦cái miệng âm đạo hoàn hảo!"
+[388] Bà chủ quán trọ⤦(Chụt…)
+[389] Bà chủ quán trọ⤦"Nào…a….hừ…chụt⤦nếu..ờ…cậu..?"
+[390] Bà chủ quán trọ⤦(Vậy…ờ…)
+[391] Bạn⤦"A a…nếu cô vừa mút vừa nói,⤦cái rung động lên dương vật ta sướng lắm…!"
+[392] Bạn⤦"Ta chẳng hiểu cô đang nói gì, nhưng…"
+[393] Bạn⤦"Cô dùng lưỡi như thể đã thật sự quen với việc mút ấy"
+[394] Bạn⤦"Lưỡi cô quấn quanh cái đầu khấc,⤦và liếm sạch nó…!"
+[395] Bà chủ quán trọ⤦"Ơ…lại…a a a?"
+[396] Bạn⤦"Ơ ơ…!"
+[397] Bạn⤦"Chà chà…hông ta không ngừng động được…"
+[398] Bạn⤦"Cứ thế này ta sẽ bắn hết vào⤦cổ họng cô mất…!"
+[399] Bạn⤦"Nuốt hết đi…!"
+[400] Bà chủ quán trọ⤦"Bạch!?"
+[401] Bà chủ quán trọ⤦"Hừ…ha…."
+[402] Bà chủ quán trọ⤦"..Vậy…cậu muốn làm gì?⤦Cậu sẽ trọ ở đây chứ?"
+[403] Bạn⤦"Không…chỉ 'nghỉ' thôi"
+[404] Bà chủ quán trọ⤦"Vậy à? Nếu chỉ nghỉ thôi thì…⤦cứ ngồi xuống thư giãn"
+[405] Độ dã man tăng 1!
+[406] Bà chủ quán trọ⤦"Chào mừng, lữ khách.⤦Hôm nay cậu có thể trọ ở đây."
+[407] Bà chủ quán trọ⤦"Hô!?"
+[408] Bạn⤦"A..vâng…sướng thật…"
+[409] Bạn⤦"Có khi ta quen mất cái kiểu được xử lý⤦con dương vật chưa rửa này…"
+[410] Bà chủ quán trọ⤦(Chụt!!!⤦Vậy…ờ…)
+[411] Bà chủ quán trọ⤦"Nào…a….hừ…chụt⤦nếu..ờ…cậu..?"
+[412] Bà chủ quán trọ⤦(Chụt! Chụt!⤦Nhớp! Nhớp…)
+[413] Bạn⤦"Cô mút hăng hơn⤦lần trước…"
+[414] Bạn⤦"Lần trước ta còn tưởng cô đã quen,⤦nhưng cô chỉ là bà chủ quán trọ dâm đãng⤦mê mút thôi, đúng không!?"
+[415] Bạn⤦"Vậy thì⤦cứ tập trung làm cho dương vật ta⤦sướng đi…"
+[416] Bạn⤦"Này! Mút tới tận gốc đi!"
+[417] Bà chủ quán trọ⤦"Hừ…a a..!?"
+[418] Bạn⤦"Ơ…cổ họng cô siết⤦giỏi thật…!"
+[419] Bà chủ quán trọ⤦"Ơ ơ…ư ư….)"
+[420] Bạn⤦"Cô mút dương vật ta tới tận cổ họng⤦mà mặt không nhăn nhó chút nào…"
+[421] Bạn⤦"Cô thật sự thích dương vật, đúng không?"
+[422] Bạn⤦"….vậy thì, cô có thể nhận tinh dịch của ta⤦cứ tận hưởng đi…uống hết đi…!"
+[423] Bà chủ quán trọ⤦"Wahhh…!"
+[424] Bà chủ quán trọ⤦"Hừ…ư…⤦Ha..Ha a…"
+[425] Bà chủ quán trọ⤦"…vậy…cậu muốn làm gì?⤦Cậu sẽ trọ ở đây chứ?"
+[426] Bạn⤦"Không, chỉ 'nghỉ' thôi là đủ"
+[427] Bà chủ quán trọ⤦"Vậy à?...."
+[428] Bạn⤦"Hay cô muốn ta 'trọ' lại?"
+[429] Bà chủ quán trọ⤦"Đúng thế. Đây là quán trọ nên…"
+[430] Bạn⤦"Không hẳn, nhưng…⤦nếu chỉ nghỉ thôi thì ta không được thưởng thức⤦con dương vật đáng yêu của cô nhiều, đúng không?"
+[431] Bà chủ quán trọ⤦"…Chuyện là…tôi có chồng rồi, nên⤦phải nói lời xin lỗi.Tôi không⤦phục vụ chuyện ấy đâu. Xin lỗi nhé"
+[432] Độ dã man tăng 1!
+[433] Bạn⤦"Khụ!⤦Cô như bà sơ ấy. Cái âm đạo này chưa từng được dùng bao giờ à?!"
+[434] Bà sơ⤦"Lạy Chúa chúng con ở trên trời…"
+[435] Bạn⤦"Hử!? Bị đàn ông đâm mà cô cầu nguyện à?"
+[436] Bà sơ⤦"Xin thương xót, và⤦khắc tên Người lên ngực con"
+[437] Bà sơ⤦"Xin mang lại một thế giới an bình thể hiện⤦trái tim Người⤦khắp thế gian"
+[438] Bạn⤦"….tập trung…."
+[439] Bạn⤦"Ta sẽ đâm cô sung mãn hơn!"
+[440] Bà sơ⤦"Để đời sống chúng con không thêm⤦bế tắc,⤦xin ban phước lành cho con"
+[441] Bạn⤦"Hừ…thế này thì còn lâu mới xong…!"
+[442] Bạn⤦"Đây là cái âm đạo trinh nữ mà cô giữ cho⤦Chúa. Tiếc không khi phải trao nó cho ta?"
+[443] Bạn⤦"Nói gì đi chứ!"
+[444] Bà sơ⤦"Xin tha thứ cho những tội con sắp phạm"
+[445] Bà sơ⤦"Vì mọi tội lỗi chúng con có…⤦xin ban ơn tha thứ cho con…"
+[446] Bạn⤦"Cô đang giảng đạo cho ta đấy à? Khỉ thật…!"
+[447] Bạn⤦"Im mồm và ngoan ngoãn đi được không?!"
+[448] Bà sơ⤦"Xin an bình tìm cho con một chỗ trong⤦trái tim nhân hậu của Người"
+[449] Bà sơ⤦"Tất cả đều tùy vào sự trợ giúp con có thể nhận⤦từ Người"
+[450] Bạn⤦"Úi! Ta nghĩ mình sắp bắn vào trong cô.⤦Nhớ mà nhận lấy!!"
+[451] Bà sơ⤦"…! Lạy Chúa….xin thương xót con vì⤦…mọi tội lỗi của con"
+[452] Bạn⤦(Dù sao thì, ta nhất định sẽ…hạ gục⤦cô này…!)
+[453] Độ dã man tăng 1!
+[454] Bạn⤦"Khỉ thật…⤦Cái âm đạo này gần như chưa từng được dùng, chặt thật…!"
+[455] Bà sơ⤦"Lạy Chúa chúng con ở trên trời…"
+[456] Bạn⤦"…lại bắt đầu rồi…"
+[457] Bạn⤦"Hôm nay ta sẽ không để cô 'cầu nguyện⤦cho đàng hoàng' đâu"
+[458] Bà sơ⤦"Xin thương xót, và⤦khắc tên Người lên ngực con"
+[459] Bà sơ⤦"Xin mang lại một thế giới an bình thể hiện⤦trái tim Người khắp thế gian"
+[460] Bạn⤦"Mỗi lần ta đâm vào chỗ sâu bên trong, cô⤦lại nín thở, đúng không?"
+[461] Bạn⤦"Cảm giác sau lần đầu khá hơn rồi, đúng không?"
+[462] Bạn⤦"Sau khi xong chuyện, cô có thủ dâm để⤦sám hối không?"
+[463] Bà sơ⤦"Để đời sống chúng con không thêm⤦bế tắc,⤦xin ban phước lành cho con"
+[464] Bạn⤦"Hừ…vậy là cô đang làm tình trước mặt vị Chúa⤦mà cô tin?⤦Làm cho xấu hổ hơn đi!"
+[465] Bạn⤦"Hay là cô thích bị nhìn khi làm chuyện đó?"
+[466] Bà sơ⤦"…!"
+[467] Bạn⤦"A..cô vừa siết âm đạo chặt hơn⤦đấy à?"
+[468] Bà sơ⤦"Xin tha thứ cho những tội con sắp phạm"
+[469] Bà sơ⤦"Vì mọi tội lỗi chúng con có…⤦xin ban ơn tha thứ cho con…"
+[470] Bạn⤦"..Không sao. Làm thế này, cô sẽ thành một⤦bà sơ dâm đãng hư hỏng.⤦Tới khi đạt tới mức đó, ta sẽ dạy cô hương vị dương vật của ta"
+[471] Bạn⤦"Vì thế, giờ ta sẽ nhanh hơn một chút,⤦được chứ?"
+[472] Bà sơ⤦"Xin…. an bình tìm... ⤦cho con một chỗ trong⤦trái tim nhân hậu của Người"
+[473] Bà sơ⤦"Tất,,, tất cả đều tùy vào ..a a….⤦sự trợ giúp con có thể nhận⤦từ Người"
+[474] Bạn⤦"Ta sắp xuất tinh trong cô..cảm nhận dương vật ta trên⤦tử cung đi!"
+[475] Bà sơ⤦"A a a a…!"
+[476] Bà sơ⤦"Lạy…Chúa…mọi tội của con…⤦Xin thương xót chúng…"
+[477] Độ dã man tăng 1!
+[478] Bạn⤦"Khoan đã? Cô đã ướt thế này rồi à?"
+[479] Bạn⤦"Làm tình trước mặt Chúa…Do you like me that⤦much?"
+[480] Bà sơ⤦"Lạy Chúa chúng con ở trên trời…"
+[481] Bạn⤦"…lại nữa…Ta nghe phát ngán rồi…"
+[482] Bà sơ⤦"Xin thương xót và khắc dương vật Người⤦..lên âm đạo con, làm ơn"
+[483] Bạn⤦"Hử?"
+[484] Bà sơ⤦"Cũng như trái tim Người, dương vật Người…⤦to và cứng và ấm…⤦ban phước cho con…bên trong"
+[485] Bạn⤦"Gì? Cô tưởng cô đang làm tình với⤦Chúa chứ không phải ta à?"
+[486] Bạn⤦"Bất ngờ đấy. Chính ta là kẻ đang dày vò⤦âm đạo cô.⤦Là ta. Ta, nghe rõ chưa?"
+[487] Bạn⤦"Hay cô đang nói ta là Chúa?"
+[488] Bà sơ⤦"Để đời sống tình dục chúng con không⤦bế tắc,⤦xin ban phước cho con bằng thứ tuyệt vời của Người…"
+[489] Bạn⤦"Ta không phải Chúa, nhưng ta biết cách làm thỏa mãn⤦trọn vẹn cái âm đạo trần trụi của cô"
+[490] Bạn⤦"Cô đang bị một gã không quen dày vò trước⤦mặt kẻ cô yêu đơn phương.⤦Điều đó làm cô hưng phấn à?"
+[491] Bà sơ⤦"Ơ….!"
+[492] Bạn⤦"Vậy à?...Thôi được.⤦Có vẻ cô không thể ngừng cầu nguyện giữa chừng…"
+[493] Bạn⤦"Cứ thề trên dương vật của Chúa cô đi…"
+[494] Bạn⤦"Người sẽ không cứu cô dù ta có dày vò cô.⤦Vị thần của nghệ thuật mút!"
+[495] Bà sơ⤦"A…! Wah! Xin tha thứ cho những tội⤦con sắp phạm"
+[496] Bà sơ⤦"Này..những…..cái đó⤦..chúng…con có…!"
+[497] Bà sơ⤦"Mọi…tội lỗi…!?⤦Xin…bằng cách nào đó…tha thứ cho con…!"
+[498] Bạn⤦"Càng…càng dùng nhiều…cái âm đạo này⤦càng chặt ra…"
+[499] Bạn⤦"Phí thật khi cô giữ trinh tiết"
+[500] Bà sơ⤦"Xin an bình…tìm một chỗ…tốt…⤦cho tinh trùng của Người trong âm đạo con!⤦Xin ban tinh dịch cho con!"
+[501] Bà sơ⤦"Tất,,, tất cả đều tùy vào ..a a….⤦sự trợ giúp con có thể nhận⤦Tất cả tùy vào dương vật của Người!"
+[502] Bạn⤦"Ta là con ngoan. Ta sẽ gieo hạt giống như một⤦phần thưởng!"
+[503] Bà sơ⤦"A a a a…!"⤦Nó ra rồi…nóng quá..ra ngoài…!"
+[504] Bà sơ⤦"Hừ….hì..hì…!!"
+[505] Bà sơ⤦"Ha a a…lạy Chúa…lạy Chúa…"
+[506] Bà sơ⤦"Sự ngu muội của con…⤦Con yêu dương vật của Người…⤦Xin thương xót chúng…"
+[507] Độ dã man tăng 1!
+[508] Cô gái trong thị trấn⤦"A a ha! Nó cao đấy, nếu cậu nâng nó lên!"
+[509] Bạn⤦"Đúng rồi. Đúng thế chứ?⤦Cô đang đối mặt với một cú ngã dốc đứng!"
+[510] Cô gái trong thị trấn⤦"Hì!?"
+[511] Bạn⤦"Ư!...âm đạo cô chặt quá…⤦Cái kiểu cô mở chân ra…ta chịu không nổi…!"
+[512] Bạn⤦"Còn cô thì sao?"
+[513] Cô gái trong thị trấn⤦"Ông chú, ông hơi kỳ lạ"
+[514] Bạn⤦"Không phải 'ông chú'. Gọi ta là 'anh'"
+[515] Cô gái trong thị trấn⤦"Anh…"
+[516] Bạn⤦"Gì?"
+[517] Cô gái trong thị trấn⤦"Dương vật của anh…⤦đang ở trong người em bây giờ?"
+[518] Bạn⤦"A…ừ…xin lỗi…ta đút vào nhầm"
+[519] Bạn⤦"Ta sẽ rút ra ngay…hay là định rút ra"
+[520] Bạn⤦"Này này!"
+[521] Cô gái trong thị trấn⤦"Hả!?"
+[522] Bạn⤦"A! Không thể nào.⤦Âm đạo cô sướng thật…⤦Ta vào tận bên trong dễ ợt…"
+[523] Cô gái trong thị trấn⤦"Âm…?"
+[524] Bạn⤦"Ừ, cái lỗ mà anh đang đút dương vật⤦vào.⤦Người ta gọi đó là âm đạo"
+[525] Cô gái trong thị trấn⤦"Âm đạo…?"
+[526] Bạn⤦"Đúng rồi. Khi con trai và con gái chơi với nhau,⤦con trai đút dương vật vào âm đạo con gái"
+[527] Bạn⤦"Người ta gọi đó là 'giấu cái xúc xích'! Nhớ⤦nhé!"
+[528] Cô gái trong thị trấn⤦"Ra thế!⤦Em mới chỉ chơi với con gái nên không⤦biết!"
+[529] Cô gái trong thị trấn⤦"Này! Nhìn nè!⤦Em không biết trò 'giấu xúc xích' của ông chú này…à⤦anh này!"
+[530] Cô gái trong thị trấn⤦"Hơi đau một chút, nhưng⤦âm đạo em lại thấy sướng…lạ thật!"
+[531] Bạn⤦"Vậy thì, ta sẽ xuất tinh vào trong"
+[532] Cô gái trong thị trấn⤦"Hả?!"
+[533] Cô gái trong thị trấn⤦"A a a!? Có gì đó đang chảy ra…!"
+[534] Bạn⤦"A a…sướng thật…⤦Chơi lại trò 'giấu xúc xích' đi!"
+[535] Cô gái trong thị trấn⤦"Ừ…mình sẽ giấu xúc xích!"
+[536] Độ dã man tăng 1!
+[537] Cô gái trong thị trấn⤦"Chơi lại trò 'giấu xúc xích' nhé?"
+[538] Bạn⤦"Em không muốn à?"
+[539] Cô gái trong thị trấn⤦"Không phải thế! Được, mình chơi lại trò 'giấu⤦xúc xích' cùng nhau đi!"
+[540] Cô gái trong thị trấn⤦"A a a…⤦Dương vật của anh đang ở trong….!"
+[541] Bạn⤦"Wah! Chặt thật đấy…⤦Tất nhiên là không bằng lần đầu của em,⤦thế…"
+[542] Cô gái trong thị trấn⤦"Anh…anh đang phát ra tiếng thỏa mãn⤦kìa"
+[543] Bạn⤦"Đúng rồi. Con trai và con gái đều thấy sướng⤦khi chơi trò⤦'giấu xúc xích'. Đây là trò tuyệt lắm"
+[544] Cô gái trong thị trấn⤦"Anh nói đúng!"
+[545] Bạn⤦"Không sướng à?"
+[546] Cô gái trong thị trấn⤦"Thì…khi⤦dương vật của anh ở sâu⤦tận bên trong…"
+[547] Cô gái trong thị trấn⤦"Ý thức em mờ đi,⤦và em thấy lạ lắm!"
+[548] Bạn⤦"Đó là trạng thái 'âm đạo thấy sướng' đấy,⤦biết không"
+[549] Cô gái trong thị trấn⤦"Thật không?"
+[550] Bạn⤦"Thật chứ. Khi con trai thấy sướng, cái thứ⤦trắng⤦' nước đầu hàng' đó sẽ chảy ra từ dương vật của họ"
+[551] Cô gái trong thị trấn⤦" 'Nước..đầu hàng'?"
+[552] Bạn⤦"Đúng! Đúng! Vậy thì ai thấy⤦sướng trước là người đó thua!"
+[553] Cô gái trong thị trấn⤦"Được! Em sẽ không thua đâu!"
+[554] Bạn⤦"Anh cũng không dễ thua đâu…⤦Chỗ sâu bên trong là điểm yếu nhất!"
+[555] Cô gái trong thị trấn⤦"A..hừ..wah..không…không đời nào⤦Em sẽ không thua cho tới khi dương vật của anh⤦thấy sướng thật sự!"
+[556] Bạn⤦"A a a…Cô mà bật tiếng to là cô siết⤦chặt lắm đấy..!"
+[557] Bạn⤦"Không thể nào…nó ra rồi..!"
+[558] Cô gái trong thị trấn⤦"A a…đ..đột nhiên…đừng có đột nhiên⤦đẩy⤦dương vật vào sâu như thế!!"
+[559] Cô gái trong thị trấn⤦"Wahhh…..!!"
+[560] Bạn⤦"Ha a!!..Ha a!!.."
+[561] Bạn⤦"Ai..ai trong hai ta thắng?"
+[562] Cô gái trong thị trấn⤦"Ư…hì…a a…âm đạo⤦Em…thấy kiểu gì ấy…⤦không sướng lắm…"
+[563] Bạn⤦"Đừng xạo! Cô đã lên đỉnh và run lẩy bẩy vì nó"
+[564] Bạn⤦"Vậy là hòa à?"
+[565] Bạn⤦"Lần này phân thắng bại đi"
+[566] Cô gái trong thị trấn⤦"Chà…em sẽ không thua đâu, nên…!"
+[567] Độ dã man tăng 1!
+[568] Cô gái trong thị trấn⤦"Này! Chơi 'giấu xúc xích' đi"
+[569] Bạn⤦"A..cô hăng thật"
+[570] Cô gái trong thị trấn⤦"Lần này em sẽ không thua đâu,⤦biết chưa!"
+[571] Bạn⤦"Vậy thì ta cũng không nể nang…"
+[572] Cô gái trong thị trấn⤦"A a a…⤦Dương vật của anh…thật ra to ghê!"
+[573] Bạn⤦"Âm đạo cô đang quấn lấy nó, và …."
+[574] Bạn⤦"Cái âm đạo dâm đãng phơi bày thế này….⤦Không ai nghĩ nó đã bị dùng mấy⤦lần rồi…!"
+[575] Cô gái trong thị trấn⤦"Thế nào? Sướng không?"
+[576] Bạn⤦"A a a…trận này sẽ hay đây, ta⤦nghĩ thế…!"
+[577] Bạn⤦"Nếu cô nghĩ thế thì ta phải làm⤦nghiêm túc…"
+[578] Cô gái trong thị trấn⤦"A…ư ư….vâng!?⤦Nó…sướng…quá..điên cuồng quá!"
+[579] Bạn⤦"Đây mới là làm tình người lớn!⤦Tận hưởng đi!"
+[580] Cô gái trong thị trấn⤦"Tuyệt! Giấu xúc xích…⤦A…bụng em rối tung lên rồi!"
+[581] Cô gái trong thị trấn⤦"Dừng..dừng đi…em không thua.⤦Hôm nay em nhất định không thua!"
+[582] Bạn⤦"Không thua? Cô vừa lên đỉnh bao nhiêu lần rồi!"
+[583] Cô gái trong thị trấn⤦"Nhưng nó…sướng…quá…a a a!⤦Âm đạo em…!!"
+[584] Cô gái trong thị trấn⤦"Nó ..lú..lúc nào..⤦cũng sướng thế này, nên..!!"
+[585] Bạn⤦"Vậy thì đó mới là vấn đề thật sự"
+[586] Bạn⤦"Ta sẽ cứ đổ hạt giống vào cái âm đạo dâm đãng đó!"
+[587] Cô gái trong thị trấn⤦"Hạt giống…hả?"
+[588] Bạn⤦"A…nó…ra rồi..đang ra…"
+[589] Bạn⤦"Nhận lấy và chấp nhận cú bắn trong đi!!"
+[590] Cô gái trong thị trấn⤦"Hì…Wah…nóng thật đấy…!"
+[591] Cô gái trong thị trấn⤦"Hì..ừ…âm đạo em sướng quá.⤦Em sắp tè ra mất…"
+[592] Cô gái trong thị trấn⤦"Trong bụng em…⤦Ha a…nước đầu hàng từ dương vật của anh.⤦Nhiều quá…"
+[593] Bạn⤦"Vậy là ta lại thắng, đúng không?"
+[594] Bạn⤦"Trông cô sướng lắm…⤦lên đỉnh hết lần này tới lần khác trong âm đạo"
+[595] Cô gái trong thị trấn⤦"Ư…"
+[596] Cô gái trong thị trấn⤦"…Nhưng lần này em sẽ không thua đâu…"
+[597] Cô gái trong thị trấn⤦"Lần này em nhất định…⤦sẽ làm dương vật của anh…thấy sướng⤦trước khi em thấy sướng!"
+[598] Độ dã man tăng 1!
+[599] Bạn⤦"Wah…cái âm đạo thượng hạng của nữ hoàng sướng⤦thật!"
+[600] Nữ hoàng⤦"Hừ..!"
+[601] Bạn⤦"Cô trông trẻ tới mức ta không thể đoán cô⤦là mẹ của một đứa nhỏ"
+[602] Bạn⤦"Trẻ và mềm thế, âm đạo cô bó rất chặt…⤦cô đúng là có phong thái hoàng gia?"
+[603] Nữ hoàng⤦"Đức vua, phụ thân của con ta, cũng nói⤦miệng rằng 'đây là chính nghĩa', nhưng…⤦chắc người không nghĩ thế"
+[604] Nữ hoàng⤦"Từ phòng bên cạnh, ta nghe thấy⤦tiếng khóc yếu ớt của người…và đó là thứ⤦ta chưa từng nghe bao giờ"
+[605] Bạn⤦"Dạo này đức vua không chăm lo nhu cầu của cô⤦à?⤦Tiếc thật, cô đẹp thế này"
+[606] Bạn⤦"Cô có cái âm đạo dễ chịu thế này…⤦chồng cô nên trân trọng nó hơn"
+[607] Nữ hoàng⤦"Ta đã từng giao chiến với ma vương đó, ngươi biết không"
+[608] Nữ hoàng⤦"Chúng thực sự rất mạnh, và⤦đã nhiều lần ta nghĩ 'có lẽ lần này⤦ta không qua được mất'"
+[609] Nữ hoàng⤦"Nhưng, nếu có những đồng đội ta tin tưởng bên mình,⤦thì ta đã có thể hạ được con ác ma"
+[610] Bạn⤦"A…âm đạo hoàng gia sướng thật đấy…⤦ta bắn vào trong được không?"
+[611] Nữ hoàng⤦"Ta mong con bé cũng có những⤦đồng đội như thế bên cạnh…"
+[612] Bạn⤦"Thôi được rồi, giờ ta sẽ làm cho nữ hoàng mang thai, nên⤦khi đứa bé chào đời, hãy cho ta đi cùng ngươi như một phần⤦của gia đình"
+[613] Bạn⤦"Hử! Ngươi phải mang thai vì con gái ngươi chứ…!"
+[614] Nữ hoàng⤦"A…!"
+[615] Bạn⤦"…Hử…"
+[616] Nữ hoàng⤦"..Con bé đó..thật đáng lo…⤦Ta là một nữ hoàng thất bại sao?"
+[617] Độ dã thú tăng 1!
+[618] Nữ hoàng⤦"!....!"
+[619] Bạn⤦"Oa…âm đạo này thật tình cảm,⤦nó quấn lấy ta…"
+[620] Bạn⤦"Nếu ta dùng nó một lần, ngươi sẽ nhớ mãi⤦niềm vui của một người phụ nữ chứ?
+[621] Nữ hoàng⤦"Là một nữ hoàng…⤦đó là một vinh dự lớn…ưhh…!"
+[622] Nữ hoàng⤦"Nghĩ cho đất nước,⤦ta có thể cho dân chúng thấy hoàng tộc,⤦và trở thành lương tâm duy nhất…!"
+[623] Bạn⤦"Thái độ của ngươi bỗng nhiên khá lên nhỉ?⤦Chắc lâu rồi ngươi không được làm chuyện đó"
+[624] Bạn⤦"Ngươi đẹp thế này, và⤦âm đạo ngươi vẫn còn là thứ đàn ông thèm muốn⤦Thật đáng tiếc"
+[625] Nữ hoàng⤦"Phụ thân nó, đức vua, có nói⤦vài câu cho có, nhưng….⤦có lẽ lòng ngài không ở đó"
+[626] Bạn⤦"Ta sẽ đảm bảo mình cũng hưởng đủ phần của⤦đức vua luôn"
+[627] Nữ hoàng⤦"Khi ta dụ ngài lên giường,⤦ngài chẳng cương lên được chút nào….⤦Hẳn con gái ta đang lo lắm…"
+[628] Bạn⤦"Ồ thật sao? Là thế à?"
+[629] Bạn⤦"Nếu dân chúng biết đức vua bất lực,⤦họ sẽ nghĩ gì?"
+[630] Bạn⤦"Có khi một kẻ như ta, kẻ cương cứng thật sự được,⤦sẽ còn⤦nổi tiếng hơn ngài ấy?"
+[631] Nữ hoàng⤦"À…ngày trước, ta đã phải chiến đấu với⤦một con ác ma"
+[632] Nữ hoàng⤦"Lúc đó…ta rất mạnh, và⤦dù đã nhiều lần nghĩ '⤦lần này có lẽ không xong rồi"
+[633] Nữ hoàng⤦"Dù vậy, vì có những đồng đội ta tin tưởng⤦ở bên,⤦nên ta mới hạ được con ác ma"
+[634] Bạn⤦"A…âm đạo hoàng gia sướng thật đấy…⤦ta bắn vào trong được không?"
+[635] Nữ hoàng⤦"Con bé …nó đã cứu chúng ta trong một tình thế⤦rất khó khăn.⤦Ta mong nó có đồng đội bên cạnh…"
+[636] Bạn⤦"Ngươi nên lo cho cái tử cung của mình⤦hơn là lo cho con gái"
+[637] Bạn⤦"Ngươi cần dùng tinh trùng của ta để thụ tinh⤦cho cái trứng hoàng gia đấy! Oa ha ha!"
+[638] Nữ hoàng⤦"A…nóng quá..!"
+[639] Bạn⤦"…ha ha..nói y như một người vợ.⤦Gợi tình quá đi…âm đạo dính nhớp của ngươi"
+[640] Nữ hoàng⤦"..Ta…đang lo cho…con gái ta…⤦..Nếu…ác ma…như chuyện đã xảy ra lần..⤦đó…"
+[641] Độ dã thú tăng 1!
+[642] Nữ hoàng⤦"Hộ!"
+[643] Bạn⤦"Oa…ngươi còn siết mạnh hơn nữa..!"
+[644] Bạn⤦"Ngươi thèm tinh dịch của ta đến thế sao!"
+[645] Nữ hoàng⤦"Âm đạo ta..được nhận nó…⤦với một người phụ nữ…là vinh dự lớn….⤦….nó…!"
+[646] Nữ hoàng⤦"Ta có trái tim biết chạy theo dương vật.⤦Đó là bản năng của cả đàn ông lẫn⤦đàn bà…!"
+[647] Bạn⤦"Ồ! Ồ! Nữ hoàng điện hạ nói thế có được không?"
+[648] Bạn⤦"Cứ như ngươi đang nói rằng phụ nữ vương quốc⤦này toàn là⤦lũ đĩ để cho mang thai vậy, phải không?"
+[649] Nữ hoàng⤦"Đức vua cha nó cũng nói⤦bảo muốn được làm bằng miệng..ahh…⤦Toàn nói mấy thứ ngài thích"
+[650] Nữ hoàng⤦"Nếu ngươi mút hết sức,⤦thì sẽ⤦bị bắn tinh lên mặt thôi…"
+[651] Nữ hoàng⤦"Ngài chẳng làm gì cho âm đạo ta cả, và⤦vì ngài ích kỷ,⤦ngài chỉ muốn ta làm dương vật ngài sướng thôi!"
+[652] Bạn⤦"Thật sao? Vậy đức vua chỉ thích được bú thôi à?...⤦Chà, ta hiểu sức hấp dẫn của việc bắn tinh⤦lên khuôn mặt đẹp đó"
+[653] Bạn⤦"Nhưng vì biết ngài sẽ không làm thế cho ngươi,⤦lát nữa ta sẽ làm mà không cần ngươi bú"
+[654] Bạn⤦"Ngươi dâm thật đấy nhỉ"
+[655] Nữ hoàng⤦"À…ngày trước, ta đã phải chiến đấu với⤦một con ác ma"
+[656] Nữ hoàng⤦"Dương vật của ngươi thật sự…thật sự to quá.⤦dù đã nhiều lần ta nghĩ 'lần này có lẽ⤦không xong rồi"
+[657] Nữ hoàng⤦"Đúng, nó vào tận sâu bên trong⤦ta muốn đẩy mạnh hơn nữa…⤦lần này đến lần khác…!"
+[658] Nữ hoàng⤦"Ngay khi ta nghĩ mình muốn trở thành⤦túi mang thai của kẻ này, thì ta lại mong⤦mọi người tới cứu ta"
+[659] Bạn⤦"Hả? Vậy là ngươi từng có kiểu trải nghiệm⤦làm tình sung sướng ấy⤦khi còn là nữ hoàng à"
+[660] Bạn⤦"Thế nên ngươi mới dâm thế này"
+[661] Nữ hoàng⤦"Con bé cũng…à…con ác ma…⤦cũng làm âm đạo nó sướng⤦ta muốn nó cũng được nếm thử"
+[662] Nữ hoàng⤦"Trước đó…ta…ta muốn ngươi⤦phá nát âm đạo ta hơn nữa…!"
+[663] Bạn⤦"Vậy là ngươi lo cho âm đạo của mình⤦hơn cả của con gái!"
+[664] Bạn⤦"Ta sắp bắn đấy.⤦Mà suy ngẫm đi, với đống tinh trùng trừng phạt này!"
+[665] Nữ hoàng⤦"Hử! Nó ra rồi!⤦Sữa dương vật ra một lượng khổng lồ!!"
+[666] Nữ hoàng⤦"A….ha…con gái ngươi⤦nó sẽ thành một con đĩ….⤦cứ như thế này…a ha ha ha…"
+[667] Độ dã thú tăng 1!
+[668] Bạn⤦"Ơ…xin lỗi. Ta xin lỗi"
+[669] Khách trọ⤦"Cái…cái gì thế!?⤦Đây là phòng của tôi!"
+[670] Bạn⤦"Ta làm gì à? Chỉ làm tình chút thôi"
+[671] Khách trọ⤦"Hả? A..ơ!?"
+[672] Bạn⤦"A…sướng thật…kể cả là đồ đẹp⤦thì xem hàng thật vẫn⤦kích thích hơn"
+[673] Bạn⤦"Nhìn đi! Không thấy à? Dương vật ta⤦cứng ngắc rồi đây"
+[674] Bạn⤦"Ngươi có bộ ngực to thật. Chắc ngươi cũng muốn ta⤦nhét dương vật vào đó…đồ dâm!"
+[675] Khách trọ⤦"Cái…ai…anh là ai!?"
+[676] Bạn⤦"Quan trọng à?⤦A…sắp ra…ra rồi…"
+[677] Bạn⤦"Hộ! …uống tinh hôi của ta đi"
+[678] Khách trọ⤦"Oaoo!?"
+[679] Bạn⤦"A…đỡ hơn rồi…giờ ta đi đây"
+[680] Khách trọ⤦
+[681] Bạn⤦"…gì? Muốn thêm lần nữa à?"
+[682] Khách trọ⤦"Cái…cái gì thế!?⤦Đây là phòng của tôi!"
+[683] Bạn⤦(…Cái tên này..dù nói bao nhiêu lần,⤦hắn cũng chỉ nói đúng một câu…)
+[684] Độ dã thú tăng 1!
+[685] Cô gái⤦"Kyaaa…!"
+[686] Bạn⤦"A…xin lỗi"
+[687] Cô gái⤦"Oa..gì! Gì thế?"
+[688] Bạn⤦"Hử? Không sao…thư giãn đi..thấy chưa!"
+[689] Cô gái⤦"Hử…gì..!"
+[690] Bạn⤦"…A...âm đạo còn tươi mới, chưa ai đụng, hoàn toàn⤦khác hẳn!"
+[691] Cô gái⤦"Cái…anh đang làm gì thế!?"
+[692] Bạn⤦"Hử? Đây chỉ là cách con trai con gái chơi⤦khi họ muốn thân nhau hơn thôi"
+[693] Cô gái⤦"Chơi?"
+[694] Bạn⤦"Đúng. Ta nói rồi đấy"
+[695] Cô gái⤦"Thật sao…em không biết có kiểu⤦trò chơi này!"
+[696] Bạn⤦"Nếu em làm thế này cho một thằng con trai, nó sẽ rất⤦thích em!"
+[697] Cô gái⤦"Hả? Thật không"
+[698] Bạn⤦(A…làm tình với đứa ngây thơ vẫn là nhất..!)
+[699] Cô gái⤦"Nhưng..em chưa từng thấy ai làm⤦kiểu này cả?"
+[700] Bạn⤦"Dù sao, lần sau, bảo bố em⤦dạy em về làm tình'!"
+[701] Cô gái⤦"Làm tình…?"
+[702] Bạn⤦"Đúng, làm tình. Đụ nhau kiểu thân thiện ấy.⤦Thử nói đi"
+[703] Cô gái⤦"Làm tình…"
+[704] Bạn⤦"Đúng rồi. Có khi bố em⤦sẽ làm mẫu cho em xem đấy!"
+[705] Cô gái⤦"Thế có giúp em thân với⤦bố không?"
+[706] Bạn⤦"Có khi đấy"
+[707] Cô gái⤦"Ra thế! Lần sau, em sẽ bảo bố⤦làm tình với em!"
+[708] Cô gái⤦"Cảm ơn anh đã nói cho em biết!"
+[709] Bạn⤦"Không có gì..a…nó ra rồi…!"
+[710] Bạn⤦"Ư…!"
+[711] Cô gái⤦"Kyaaa…!"
+[712] Cô gái⤦"Cái gì vừa ra thế?"
+[713] Bạn⤦"À, đó là thứ giúp thân nhau đấy.⤦Khi cả hai cùng cảm thấy như nhau⤦thì từ việc làm tình này sẽ sinh ra em bé…"
+[714] Cô gái⤦"Hả? Em bé.."
+[715] Cô gái⤦"Được không ạ?⤦Em sẽ có em bé của anh à?"
+[716] Bạn⤦"Nếu em thật sự thích ta"
+[717] Cô gái⤦"Ư! Chà, thế thì chắc cũng được…?"
+[718] Độ dã thú tăng 1!
+[719] Cô gái⤦"Vâng. Biết làm sao được ạ"
+[720] Bạn⤦"Được. Để ta tự nhiên với cái âm đạo bé nhỏ của em!"
+[721] Bạn⤦"Oa! Chặt quá, ta chịu không nổi!"
+[722] Cô gái⤦"Hử..!"
+[723] Bạn⤦"Này! Em có cảm thấy không?"
+[724] Cô gái⤦"Hừm…em không chắc lắm, nhưng…"
+[725] Cô gái⤦"Khi làm tình, vùng quanh⤦bụng dưới bắt đầu nóng lên, và⤦ngực em thấy tức…"
+[726] Bạn⤦"Oa! Xem ra chúng ta thật sự⤦hợp nhau trên giường!"
+[727] Cô gái⤦"Hợp nhau?"
+[728] Bạn⤦"Đúng! Nếu làm tình với người em không⤦thích,⤦em sẽ chẳng thấy sướng chút nào!"
+[729] Bạn⤦"Nên ý ta là cơ thể em rõ ràng⤦thích ta đấy!"
+[730] Cô gái⤦"Ồ! Vâng, nhưng…⤦mình có nói chuyện với nhau mấy đâu…?"
+[731] Bạn⤦"Không sao. Từ giờ, ta sẽ cho em một cơ thể⤦không thể⤦sống thiếu ta nữa"
+[732] Cô gái⤦"…?"
+[733] Bạn⤦"Cứ tập trung cảm nhận cho sướng đi….⤦Nhìn này! Ta sẽ lắc hông mạnh hơn"
+[734] Cô gái⤦"A..ư..a…⤦Đừng ngoáy sâu bên trong thế…"
+[735] Cô gái⤦"Khi anh ấn xuống…tự nhiên⤦thấy lạ lắm…và đầu óc em trắng xóa…⤦ trắng xóa…"
+[736] Bạn⤦"Được. Ta cũng thấy càng lúc càng lạ"
+[737] Bạn⤦"Làm tình nhiều vào, rồi em sẽ thành con lợn nái⤦không thể sống thiếu dương vật đấy"
+[738] Cô gái⤦"Hả? Lợn nái?⤦Em sẽ thành con lợn à?"
+[739] Bạn⤦"A…ta sắp ra…sắp bắn…nhận⤦đi!"
+[740] Cô gái⤦"Không…không phải con lợn…!"
+[741] Bạn⤦"Này…thư giãn đi…em sẽ không thành con lợn đâu?"
+[742] Cô gái⤦"Vâng…a….thật ạ? Tuyệt quá…"
+[743] Cô gái⤦"Oaa…thế là đây là thứ anh bắn ra à⤦anh?"
+[744] Cô gái⤦"Oa! A ha! Nó nhớp nháp và⤦ghê thật!"
+[745] Độ dã thú tăng 1!
+[746] Bạn⤦"Vậy mình chơi cái 'trò chơi giúp thân nhau hơn' ⤦nhé?"
+[747] Cô gái⤦"A…anh đút nó vào rồi…!"
+[748] Bạn⤦"Ướt và nhiều nước quá…"
+[749] Bạn⤦"Dù em mới làm có vài lần,⤦mà âm đạo đã kén chọn thế này"
+[750] Cô gái⤦"A…aaa…cái kiểu đụ nhau của anh⤦sướng thật đấy, anh ơi!"
+[751] Cô gái⤦"Em thật sự⤦thích cái này!"
+[752] Bạn⤦"Em thích ta cũng được"
+[753] Cô gái⤦"Không! Không phải anh đâu,⤦em chỉ thích dương vật của anh thôi!"
+[754] Cô gái⤦"Em có thể có em bé với⤦dương vật của anh phải không?"
+[755] Bạn⤦"…chỉ dương vật ta thôi à? Sốc thật"
+[756] Bạn⤦"Dù sao, ta sẽ cho em sướng để em⤦càng ngày càng thèm dương vật của ta"
+[757] Cô gái⤦"Cảm ơn anh! A…vâng…sướng quá.⤦Cái cách anh khoan vào sướng thật!"
+[758] Cô gái⤦"Em đang kêu mấy tiếng mà con gái không nên⤦kêu…⤦Em thật sự thành con lợn nái rồi, phải không?"
+[759] Cô gái⤦"Buhee!! Cái kiểu âm đạo em bị đụ,⤦nó biến em thành con lợn dơ thích dương vật! ⤦A…hi hi"
+[760] Bạn⤦"Oaa...cái kiểu vỡ của em dữ thật"
+[761] Bạn⤦"Làm tình sướng với em đến thế à?"
+[762] Cô gái⤦"Vâng. Em thích lắm.⤦Em thích làm tình vì nó sướng quá!"
+[763] Bạn⤦"Vậy thì ta sẽ không ngần ngại⤦bắn tinh vào trong em đâu, con lợn nái nhỏ!"
+[764] Cô gái⤦"Vâng ạ! Cho em thứ trắng nhớp đó đi.⤦Nước dương vật của anh, vào trong âm đạo em⤦bắn tóe ra đi!"
+[765] Bạn⤦"Kêu đi con lợn, kêu lên!"
+[766] Cô gái⤦"Weehh!! Xin lỗi…! Âm đạo kêu đây!⤦Kêu đây! Kêu ra cái thứ tiếng⤦lẳng lơ thế này Weehh!"
+[767] Bạn⤦"Aaa….nó ra…ra…ra..!"
+[768] Cô gái⤦"Hiiii…!!"
+[769] Bạn⤦"Oaaa!? Sau khi bị bắn tinh vào trong…em còn⤦phun nước!"
+[770] Cô gái⤦"Weehh… em chỉ thích làm tình thôi…⤦Dương vật của anh sẽ cho em một em bé…"
+[771] Bạn⤦"…Chà, em có vẻ vui, nên kệ đi"
+[772] Độ dã thú tăng 1!
+[773] Bạn⤦"Hi hi…thay vì sữa bò, nhận thứ trắng⤦của ta đi"
+[774] Vợ chủ trại⤦"Sữa tôi vắt ra thật sự⤦là ngon nhất đấy"
+[775] Bạn⤦"Ồ…sục giỏi thật…"
+[776] Bạn⤦"Kẻ ngày nào cũng vắt thì⤦kỹ thuật mới giỏi thế!"
+[777] Vợ chủ trại⤦"Tươi là quan trọng. Vắt xong uống ngay⤦là ngon nhất. Anh muốn thử không?"
+[778] Bạn⤦"Nhưng cô thích uống sữa dương vật của ta mà?"
+[779] Bạn⤦"A..vâng…chắc là sữa cũng làm cô⤦hài lòng được"
+[780] Vợ chủ trại⤦"Thế nào? Ngon chứ?"
+[781] Bạn⤦"Oa! Ừ! Sướng quá đi!"
+[782] Bạn⤦"Oa ha! Đúng, uống cái sữa đáng yêu của ta đi!"
+[783] Vợ chủ trại⤦"..!!"
+[784] Vợ chủ trại⤦"Thật ra, trong đó có một chút phép thuật của tôi đấy.⤦Đó chính là cái vị bí mật⤦của nó"
+[785] Bạn⤦"Hử! Nó ra rồi. Cô nghĩ sao? Cái vị sữa đặc sệt⤦thật ra là tinh trùng đặc,⤦chẳng có vị bí mật nào cả"
+[786] Vợ chủ trại⤦"Uống xong thì đi đi⤦tôi bận lắm"
+[787] Bạn⤦"Muốn ta vắt nữa thì quay lại"
+[788] Độ dã thú tăng 1!
+[789] Bạn⤦"Mà ngồi trên ghế…không làm từ phía trước⤦được à.."
+[790] Bạn⤦"Aaa….vâng"
+[791] Nữ ác ma⤦"!....!"
+[792] Bạn⤦"Ồ…oa…âm đạo của ác ma,⤦nóng và tuyệt quá!"
+[793] Nữ ác ma⤦"Nhưng…mạng ngươi sẽ chấm dứt tại đây!"
+[794] Bạn⤦"Nếu ngươi hét to lên….nó vang lên⤦trên dương vật ta nghe sướng lắm!"
+[795] Nữ ác ma⤦"Ta sẽ ăn nội tạng ngươi,⤦để lại trên người ngươi một dấu vết⤦khiến ngươi không thể hồi phục!"
+[796] Bạn⤦"A! Đáng sợ thật. Dương vật ngươi đang giật"
+[797] Bạn⤦"Ngươi đang lấy âm đạo ra gặm cái dương vật bằng thịt của ta,⤦nên liệu mà chịu đựng đi"
+[798] Nữ ác ma⤦"Hả? Ngươi đang van xin? Hay…⤦Đó là vùng vẫy vô vọng cuối cùng?"
+[799] Nữ ác ma⤦"Hừm…khôn đấy…"
+[800] Bạn⤦"A…ôi không..nó ra mất…⤦Cứ thế này thì nó sẽ bắn vào trong⤦cái âm đạo nóng hổi⤦của ác ma mất"
+[801] Bạn⤦"Này này!"
+[802] Nữ ác ma⤦"Hử!...!"
+[803] Nữ ác ma⤦"Lát nữa quay lại đi…⤦Ta chẳng buồn giơ tay⤦với một đứa non choẹt thế này…"
+[804] Bạn⤦"Nào…với một bàn tay đã quen…"
+[805] Bạn⤦"Dù sao, cái âm đạo 'cứng nhất thế giới' cũng khá⤦phết"
+[806] Bạn⤦"Ta sẽ quay lại bắn tinh vào ngươi. Vậy đến⤦lúc khác nhé"
+[807] Độ dã thú tăng 1!
+[808] Bạn⤦"…Cứ thư giãn…ta chắc chắn sẽ cưỡng hiếp ngươi"
+[809] Nữ ác ma⤦"Haaa….!!"
+[810] Bạn⤦"Ồ…ha…Cái âm đạo đầy thịt này,⤦thật đáng để tàn phá!"
+[811] Nữ ác ma⤦"Nhưng…a…dương…dương vật của ngươi⤦chấm dứt ở đây…"
+[812] Bạn⤦"Mới bị đâm vào thôi mà ngươi đã kêu cái giọng⤦van xin thế à?"
+[813] Bạn⤦"Ngã từ trên đỉnh sướng xuống nhanh quá!"
+[814] Nữ ác ma⤦"Tinh…ta sẽ ăn tinh trùng của ngươi….⤦lần….lần thứ hai…."
+[815] Nữ ác ma⤦"Ngươi không được…làm tình…với con gái khác…⤦Ta..sẽ dâng ngươi…cơ thể ta…"
+[816] Bạn⤦"Gì thế? Ngươi là một nữ ác ma dâm đãng đến mức⤦không thể sống thiếu cơ thể ta à!"
+[817] Bạn⤦"Tử cung ngươi đang mút dương vật ta kìa…đồ dâm!"
+[818] Nữ ác ma⤦"Hả? Ngươi đang van xin?...⤦Hay…ngược lại…ồ…"
+[819] Nữ ác ma⤦"Bắn vào trong…dương vật…⤦Vào đi..vào trong…"
+[820] Bạn⤦"Van xin tinh cũng có một vẻ thanh tao⤦của loài người đấy.⤦Không biết đàn em ác ma của ta nghĩ gì nhỉ?"
+[821] Bạn⤦"A…ngại thật. Để ác ma đút⤦dương vật vào âm đạo mình,⤦ta chẳng khác gì con đĩ"
+[822] Nữ ác ma⤦"Hử! Ơ! Đừng nói thế…."
+[823] Bạn⤦"Ta sẽ bắn tinh lên ngươi, nên thề trung thành với⤦dương vật của ta đi"
+[824] Nữ ác ma⤦"Ta thề. Ta sẽ làm nô lệ của dương vật!⤦Ta sẽ đầu hàng phép thuật!"
+[825] Bạn⤦"Được! Ta sẽ ban tinh trùng vào ngươi như một phần thưởng"
+[826] Nữ ác ma⤦"Hộ! Hộ! ….⤦Cảm ơn vì nước dương vật!!"
+[827] Nữ ác ma⤦"Hêh…Aaa..a ha…"
+[828] Nữ ác ma⤦"Ta sẽ quay lại …⤦cùng cái dương vật tuyệt vời của ngươi…"
+[829] Nữ ác ma⤦"Nếu ngươi hồi phục, hãy dùng ta…"
+[830] Bạn⤦"Ha…Ngươi đang van xin dương vật à? Thảm⤦hại thật"
+[831] Bạn⤦"Nếu ngươi thật sự muốn ta làm, ta sẽ nghĩ⤦tới"
+[832] Nữ ác ma⤦"Cảm ơn…"
+[833] Độ dã thú tăng 1!
+[834] Bạn⤦"Hử!?"
+[835] Giọng nói bí ẩn⤦"..Giờ…ta sẽ đưa ngươi trở về⤦hiện tại"
+[836] Giọng nói bí ẩn⤦"Nhưng, đã quá muộn rồi…"
+[837] Bạn⤦"Quá muộn?"
+[838] Giọng nói bí ẩn⤦"Đúng, ngươi đã dính dáng quá sâu⤦với người của thế giới này"
+[839] Bạn⤦"Dính dáng. Nói cách khác là…"
+[840] Giọng nói bí ẩn⤦"Đúng. Ngươi đã rót rất nhiều tinh trùng⤦vào háng của bao nhiêu người phụ nữ"
+[841] Giọng nói bí ẩn⤦"Thế giới này có rất nhiều người mang thai⤦vì tinh trùng của ngươi"
+[842] Giọng nói bí ẩn⤦"Việc này đã phá vỡ luật nhân quả,⤦và ngươi không thể trở về thế giới hiện tại"
+[843] Bạn⤦"…Cái gì?"
+[844] Giọng nói bí ẩn⤦"Và độ dã thú của ngươi đã chuyển sang⤦ma vương"
+[845] Bạn⤦"Chà…cái đó thì ta chịu"
+[846] Bạn⤦"Dù sao, nghĩ theo hướng tốt thì⤦ít nhất ngươi sẽ có đời sống tình dục đầy đủ ở⤦dị giới.⤦Chẳng cần về thế giới của mấy đứa còn trinh làm gì"
+[847] Giọng nói bí ẩn⤦"…Cái gì?"
+[848] Bạn⤦"Ha ha ha! Đàn bà con gái đều quỳ rạp vì⤦dương vật của ta! Ha ha ha!!"
+[849] Giọng nói bí ẩn⤦"Thật hết nói. Cái này…"
+[850] Ta không thể trở về thế giới cũ, nhưng không chỉ⤦đời sống tình dục⤦mà phần còn lại của cuộc đời ta cũng rất tốt, nên ta⤦khá hài lòng.
+[851] Mục tiêu hiện tại của ta là thống trị thế giới với tư cách⤦nữ hoàng ác ma.
+[852] Vì sao?⤦Tất nhiên là "vì ta muốn tiếp tục⤦hưởng thụ nó".
+[853] …cho đến khi mọi cô gái đều thành đĩ, ta muốn⤦chơi cái "trò chơi" này.
+[854] END||||^
+[855] Honey-chan⤦"Hử…!"
+[856] Bạn⤦"Ha! Cái gì thế? Âm đạo em ướt thật đấy!2
+[857] Honey-chan⤦"Anh biết 'chơi' nghĩa là gì mà, phải không?"
+[858] Honey-chan⤦"Hử! Hử!..Nó 'sướng thật đấy'"
+[859] Bạn⤦"Ta đang sướng đây rồi!"
+[860] Bạn⤦"Ừ..âm đạo mềm của em, cái đã quen⤦đùa giỡn⤦với dương vật ta, sướng thật đấy"
+[861] Honey-chan⤦"Giá có thể hơi⤦cao, nhưng…"
+[862] Honey-chan⤦"Thế nào?"
+[863] Bạn⤦(Đây là cái gọi là "lựa chọn"…)
+[864] Bạn⤦(Nghĩa là..ta sẽ để em phục vụ âm đạo⤦miễn phí cho ta)
+[865] Có
+[866] Không
+[867] Bạn⤦(Không phải ở đây)
+[868] Bạn⤦"Ta không chơi với em đâu!"
+[869] Honey-chan⤦"Ơ..tiếc thật…"
+[870] Bạn⤦"Ha ha! Ta đang tàn phá em đây. Em nói⤦cái gì thế?!"
+[871] Bạn⤦"Ha! Ta sẽ cho em nhiều tinh dịch như tiền bo,⤦nên biết ơn mà nhận đi!"
+[872] Bạn⤦"Này!!"
+[873] Honey-chan⤦"Hử! Haa…"
+[874] Honey-chan⤦"Chơi với em sẽ sướng thật đấy,⤦anh biết không?"
+[875] Bạn⤦"Hử…chắc em bị bao nhiêu gã⤦chơi rồi. Phải không?"
+[876] Bạn⤦"Cảm giác như cái âm đạo đã quen⤦dương vật rồi"
+[877] Honey-chan⤦"Nếu anh đổi ý,⤦thì nói em nhé?"
+[878] Bạn⤦"Nếu ta muốn cọ xát trong cái âm đạo⤦lỏng lẻo đó, ta sẽ⤦nhất định liên lạc"
+[879] Độ dã thú tăng 1!
+[880] Honey-chan⤦"Hử…!"
+[881] Bạn⤦"Hi hi…như mọi khi,⤦em sẵn sàng chiến chứ?"
+[882] Bạn⤦"Em chỉ việc nhận dương vật,⤦và coi như quà tặng, xoay quanh nó…"
+[883] Honey-chan⤦"Em biết 'chơi' nghĩa là gì rồi,⤦phải không?"
+[884] Honey-chan⤦"Hử! Hử!..Nó 'sướng thật đấy'"
+[885] Honey-chan⤦"Âm đạo em…và…⤦dương vật của anh"
+[886] Honey-chan⤦"Nhóp…nhóp⤦Nhóp nhép…nhóp nhép..!"
+[887] Bạn⤦"Cái âm đạo mềm, ôm trọn, mềm mại của em⤦sướng thật đấy"
+[888] Bạn⤦"Siết chặt hơn đi, cho ta bắn đi!"
+[889] Honey-chan⤦"Ồ..hử!⤦Sâu…dương vật anh vào sâu quá!"
+[890] Honey-chan⤦"Oa…em…sắp…điên…"
+[891] Honey-chan⤦"Em trả…em trả tiền,⤦nên làm ơn⤦dừng dương vật lại!"
+[892] Bạn⤦(Lựa chọn? …hi hi..!)
+[893] Có
+[894] Không
+[895] Bạn⤦"Không!!!"
+[896] Honey-chan⤦"Vâng! Làm ơn dừng đi.⤦Em sẽ điên thật đấy!"
+[897] Bạn⤦"Kẻ chơi game lại bị chơi. Thảm⤦hại thật!"
+[898] Bạn⤦"Này…ta sẽ bắn cho em, nên liệu mà⤦cảm nhận nó trong âm đạo đi!"
+[899] Honey-chan⤦"Oa! Nó ra rồi!⤦Tinh..tinh trùng ra…⤦ra khỏi dương vật anh!!"
+[900] Bạn⤦"Hừ….là vì âm đạo em chơi với nó⤦nhiều quá⤦Độ nhạy và kỹ năng siết của em kinh thật"
+[901] Honey-chan⤦"Ơ…ơ…chơi với em.⤦Chắc sướng thật nhỉ?"
+[902] Bạn⤦"Ý em là chính em cũng sướng à?"
+[903] Bạn⤦"Cái mặt dâm thế…thật đấy!"
+[904] Honey-chan⤦"Nếu dương vật anh lại tích tinh trùng,⤦thì nói em nhé…anh có thể⤦đụ em tiếp…"
+[905] Bạn⤦"A…được…nếu ta thích"
+[906] Độ dã thú tăng 1!
+[907] "..Đâu…đây là đâu?"
+[908] "Vừa nãy ta còn nghĩ mình đang ở nhà, nhưng…⤦Rồi ta nghĩ phải ngủ sớm, thế là…?"
+[909] "Khốn…đến nhớ cũng không nhớ nổi!"
+[910] Nông trại
+[911] Vợ chủ trại⤦"Gì thế? Tôi đang vắt sữa.⤦Anh đừng có cản trở được không?"
+[912] Vợ chủ trại⤦"Sữa tôi vắt ra thật sự⤦là ngon nhất đấy"
+[913] Vợ chủ trại⤦"Tươi là quan trọng. Vắt xong uống ngay⤦là ngon nhất. Anh muốn thử không?"
+[914] Vợ chủ trại⤦"Thế nào? Ngon chứ?"
+[915] Vợ chủ trại⤦"Thật ra, trong đó có một chút phép thuật của tôi đấy.⤦Đó chính là cái vị bí mật⤦của nó"
+[916] Vợ chủ trại⤦"Uống xong thì đi đi⤦tôi bận lắm"
+[917] Vợ chủ trại⤦"Gì thế? Tôi đang vắt sữa.⤦Anh đừng có cản trở được không?"
+[918] Để được vắt
+[919] Bỏ qua
+[920] Vợ chủ trại⤦"Gì thế? Tôi đang vắt sữa.⤦Anh đừng có cản trở được không?"
+[921] Để được vắt
+[922] Bỏ qua
+[923] Tinh trùng của bạn đã bị vắt ra!
+[924] Độ dã thú tăng 1!
+[925] Thị trấn lâu đài
+[926] Đến làng Artoda
+[927] Đến lâu đài
+[928] Không đi đâu cả
+[929] Đến làng Artoda
+[930] Đến lâu đài
+[931] Không đi đâu cả
+[932] Đến làng Artoda
+[933] Đến lâu đài
+[934] Không đi đâu cả
+[935] Không thể đi xa hơn điểm này!
+[936] Viên pha lê đang phát sáng xanh.
+[937] Người dân⤦"Oaa…tôi cảm thấy sức mạnh khi ở⤦gần viên pha lê!"
+[938] Cô gái thị trấn⤦"Anh ơi…chơi đi!"
+[939] Chơi
+[940] Bỏ qua
+[941] Cô gái thị trấn⤦"Này anh…mình chơi đi!"
+[942] Chơi
+[943] Bỏ qua
+[944] Cô gái thị trấn⤦"Này anh…mình chơi đi!"
+[945] Chơi
+[946] Bỏ qua
+[947] Cô gái thị trấn⤦"Này anh…mình chơi đi!"
+[948] Cưỡng hiếp
+[949] Bỏ qua
+[950] Bạn đã tàn phá một cô gái trong thị trấn!
+[951] Độ dã thú tăng 1!
+[952] Người dân⤦"Đây là khu phố dưới lâu đài. Rất⤦nhộn nhịp phải không?⤦Có vẻ tin nữ hoàng ác ma xâm lược là bịa"
+[953] Người dân⤦"Có vẻ nữ hoàng của lâu đài này đang⤦tuyệt vọng⤦muốn tiêu diệt nữ hoàng ác ma"
+[954] Thương nhân⤦"Chào mừng! Anh có thích cái tên⤦của thị trấn không - Buyo-buyo-manju?"
+[955] Thương nhân⤦"Buyo-buyo-manju là gì à?⤦Cái sinh vật bí ẩn mềm nhũn xuất hiện ở⤦bến cảng⤦đang được bàn tán dạo này. Nó đang cõng người đấy"
+[956] Bạn⤦"Không…nghe ta nói đã chứ?"
+[957] Thương nhân⤦"Chào mừng! Anh có thích cái tên⤦của thị trấn không - Buyo-buyo-manju?"
+[958] Thương nhân⤦"Buyo-buyo-manju là gì à?⤦Cái sinh vật bí ẩn mềm nhũn xuất hiện ở⤦bến cảng⤦đang được bàn tán dạo này. Nó đang cõng người đấy"
+[959] Trẻ con trong thị trấn⤦"Oaa! Ra nhanh lên!"
+[960] Trẻ con trong thị trấn⤦"Anh cũng muốn xem nhún nhảy à?⤦Được. Mình chơi đi!"
+[961] Bạn⤦"Không…ta có nói thế đâu"
+[962] Trẻ con trong thị trấn⤦"Oaa! Ra nhanh lên!"
+[963] Trẻ con trong thị trấn⤦"Anh cũng muốn xem nhún nhảy à?⤦Được. Mình chơi đi!"
+[964] Làng Artuda
+[965] Bạn⤦"Không nên đi loanh quanh thế.⤦Ta nghĩ mình sẽ vào xem trong⤦làng thế nào"
+[966] Đến thị trấn ngầm
+[967] Không đi đâu cả
+[968] 【Cô gái】⤦"Ôi anh ơi, anh đấy à?"
+[969] Tiến hành
+[970] Dừng
+[971] 【Cô gái】⤦"Anh làm tình nữa à?"
+[972] 【Bạn】⤦"Anh ơi, em muốn thân với anh hơn"
+[973] Cưỡng hiếp
+[974] Dừng
+[975] 【Cô gái】⤦"Ôi anh, anh lại muốn làm tình với em à?"
+[976] 【Bạn】⤦"... nhớ cái vị của dương vật,⤦mặt đúng kiểu đàn bà rồi"
+[977] Cưỡng hiếp
+[978] Dừng
+[979] 【Cô gái】⤦"Làm tình! Làm tình! Làm tình-...!"
+[980] Cưỡng hiếp
+[981] Dừng
+[982] Bạn đã tàn phá một cô gái!
+[983] Độ dã thú tăng 1!
+[984] Bạn⤦"Không nên đi loanh quanh thế.⤦Ta nghĩ mình sẽ vào xem trong⤦làng thế nào"
+[985] Đến thị trấn ngầm
+[986] Không đi đâu cả
+[987] Bạn có muốn vào phòng hồi tưởng không?⤦(Lưu ý: Vào rồi thì không thể quay lại)
+[988] Có
+[989] Không
+[990] Không thể đi xa hơn điểm này!
+[991] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[992] Bạn⤦"…Ta ngạc nhiên là không có một⤦lời phàn nàn nào⤦dù ta sờ mó ngươi nhiều thế…"
+[993] Cưỡng hiếp
+[994] Bỏ qua
+[995] Cô gái trong làng⤦"Chúng..chào mừng lữ khách"⤦Đây là làng Artoda…"
+[996] Bạn⤦"Gì thế? Mặt ngươi đỏ rồi kìa?"
+[997] Bạn⤦"Vì ngươi đang mong có chuyện gì đó⤦được làm với mình à?"
+[998] Cưỡng hiếp
+[999] Bỏ qua
+[1000] Cô gái trong làng⤦"Chào mừng, ngài Dương vật….!Ở đây, ngài có thể đút nó⤦vào luôn và bắn vào trong.Đây là⤦làng âm đạo dâm đãng..hiiii…"
+[1001] Cưỡng hiếp
+[1002] Dừng
+[1003] Bạn đã tàn phá cô gái trong làng!
+[1004] Độ dã thú tăng 1!
+[1005] Bạn⤦"Đây là..?"
+[1006] Bạn⤦"…Có một cô gái đằng kia.⤦Hỏi người đó xem"
+[1007] Bạn⤦"À…xin lỗi"
+[1008] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[1009] Bạn⤦"Nếu vậy…?"
+[1010] Cô gái trong làng⤦
+[1011] Bạn⤦"…a…à…."
+[1012] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[1013] Bạn⤦"Ai thế này?⤦Cô ta hơi dị hợm à…?"
+[1014] Bạn⤦"….Không…khoan đã…"
+[1015] Bạn⤦"Có khi, đây là⤦thế giới của game ấy nhỉ"
+[1016] Bạn⤦"Kiểu khi mày nói chuyện với nhân vật,⤦chúng chỉ lặp lại đúng mấy câu⤦đó…"
+[1017] Bạn⤦"….bắt đầu rồi đây…"
+[1018] Bạn⤦"…này…"
+[1019] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[1020] Bạn⤦"Tên ngươi là gì?"
+[1021] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[1022] Bạn⤦"Món ăn ngươi thích nhất là gì?"
+[1023] Cô gái trong làng⤦"Chào mừng lữ khách!⤦Đây là làng Artoda!"
+[1024] Bạn⤦"Biết ngay mà!"⤦..vậy nghĩa là ta có thể làm bất cứ thứ gì mình⤦thích…"
+[1025] Cô gái trong làng⤦
+[1026] Cô gái trong làng⤦
+[1027] Bạn⤦(Biết ngay mà! Không nói thì⤦nó chẳng nói câu nào, mà cũng không chống cự⤦gì!)
+[1028] Bạn⤦(Không biết là mơ hay thật, nhưng ta⤦thấy may mắn ghê!⤦Được sờ bộ ngực mềm thế này…!)
+[1029] Cô gái trong làng⤦
+[1030] Bạn⤦(….Nhưng, chẳng có phản ứng gì,⤦hơi chán…với lại…)
+[1031] Bạn⤦(Thế này thì sao?!)
+[1032] Cô gái trong làng⤦
+[1033] Bạn⤦(…không có phản ứng à?...⤦Khốn…thế này thì chỉ còn cách tấn công thẳng vào⤦âm vật!)
+[1034] Cô gái trong làng⤦"…hử…."
+[1035] Bạn⤦(Này! Này!..Không kêu lên, nhưng⤦rõ ràng là đang cảm nhận….⤦Đầu ngón tay ta dính nhớp rồi…)
+[1036] Bạn⤦"Này! Thật ra ngươi đang cảm nhận đúng không? Thử⤦kêu lên xem"
+[1037] Cô gái trong làng⤦"Chào mừng, lữ khách…!⤦Đây…đây là…ơ…⤦A..làng…Artoda…!"
+[1038] Bạn⤦(Lời thì gần như y hệt, nhưng…⤦giọng lại rất gợi tình….nghĩa là⤦ngươi đang cảm nhận thật, phải không?)
+[1039] Bạn⤦"Oa…tay ta dính đầy nước âm đạo…."
+[1040] Bạn⤦"…Phải cởi đồ con bé này ra"
+[1041] Cô gái trong làng⤦"A….ơ…chào mừng lữ khách..!⤦Hử..Đây là làng Artoda!"
+[1042] Bạn⤦(Có vẻ hơi hụt hơi, nhưng⤦nó đang trở lại bình thường)
+[1043] Mỗi lần làm chuyện sắc dục với NPC,⤦độ dã thú của bạn sẽ tăng.
+[1044] Kết thúc thay đổi tùy theo độ dã thú của bạn
+[1045] Đứa trẻ trong làng⤦"Anh ơi, anh từ đâu đến?⤦Lâu đài à? Hay từ nơi khác?"
+[1046] Quái vật⤦"Này! Ta không phải slime xấu đâu nhé.⤦Bọn ta nuôi nó ở đây"
+[1047] Bạn⤦"Này!"
+[1048] Người dân⤦"Ừ!! Vì nữ hoàng ác ma mà nước⤦đọng lại hết"
+[1049] Người dân⤦"Chưa thấy anh bao giờ. Dù sao, làng này⤦không bị nữ hoàng ác ma đe dọa, nên⤦cũng đỡ lo"
+[1050] Bạn⤦"Nữ hoàng ác ma?"
+[1051] Người dân⤦"Chưa thấy anh bao giờ. Dù sao, làng này⤦không bị nữ hoàng ác ma đe dọa, nên⤦cũng đỡ lo"
+[1052] Bạn⤦"Ừ..giống như có vua bình thường, thì cũng⤦có nữ hoàng ác ma⤦ở quanh đây thật"
+[1053] Người dân⤦"Chưa thấy anh bao giờ. Dù sao, làng này⤦không bị nữ hoàng ác ma đe dọa, nên⤦cũng đỡ lo"
+[1054] Bạn⤦"Chà, chẳng liên quan gì đến mình"
+[1055] Người dân⤦"Chưa thấy anh bao giờ. Dù sao, làng này⤦không bị nữ hoàng ác ma đe dọa, nên⤦cũng đỡ lo"
+[1056] Cửa hàng dụng cụ
+[1057] Cửa hàng dụng cụ⤦"Vì nữ hoàng ác ma, bọn tôi⤦thiếu hàng⤦Xin lỗi, anh thử chỗ khác nhé?"
+[1058] Bà mẹ ở cửa hàng dụng cụ⤦"Vâng, vì nữ hoàng ác ma,⤦việc buôn bán của bọn tôi⤦đang gặp khó khăn"
+[1059] Quán trọ
+[1060] Quán trọ⤦"Chào mừng.⤦Anh định ở đây à?"
+[1061] Nhà dân
+[1062] Người dân⤦"Hiếm lắm mới có lữ khách⤦trong làng này.⤦Anh không sợ nữ hoàng ác ma à?"
+[1063] Bạn⤦"Này! Cái gì thế! 'Có' hay 'Không'?"
+[1064] Có
+[1065] Không
+[1066] Bạn⤦"Chắc là 'Có' cho xong"
+[1067] Người dân⤦"Này! Anh không sợ⤦nữ hoàng ác ma à?⤦Chắc anh chỉ gan thôi? Oa ha ha"
+[1068] Bạn⤦"Hả? Cái gì thế? Biết làm sao được"
+[1069] Bạn⤦"Dù sao, cứ nói 'Không' cho xong"
+[1070] Người dân⤦"Oa ha ha…đúng rồi! Tôi đáng sợ lắm đấy"
+[1071] Bạn⤦"Lão già này là ai thế…?"
+[1072] Người dân⤦"Hiếm lắm mới có lữ khách⤦trong làng này.⤦Anh không sợ nữ hoàng ác ma à?"
+[1073] Có
+[1074] Không
+[1075] Bạn⤦"Dù sao…được rồi⤦Phiền quá đi"
+[1076] Bạn⤦"Dù sao…được rồi⤦Phiền quá đi"
+[1077] Nhà thờ
+[1078] Nữ tu⤦"Lạy Chúa trên trời…"
+[1079] Nữ tu⤦"Xin thương xót, và⤦in danh Người vào ngực con"
+[1080] Nữ tu⤦"Xin mang đến một thế giới bình yên⤦đại diện cho trái tim Người⤦khắp thế gian"
+[1081] Nữ tu⤦"Để cuộc sống của chúng con không trở nên⤦chật vật hơn,⤦xin ban phước lành cho con"
+[1082] Nữ tu⤦"Xin tha tội cho những gì con sắp làm"
+[1083] Nữ tu⤦"Vì mọi tội lỗi chúng con đã gây ra…⤦xin ban cho con sự tha thứ…"
+[1084] Nữ tu⤦"Xin hãy bình yên tìm cho con một chỗ trong⤦trái tim nhân hậu của Người"
+[1085] Nữ tu⤦"Tất cả đều nhờ vào sự giúp đỡ con nhận được⤦từ Người"
+[1086] Nữ tu⤦"Lạy Chúa trên trời…⤦Xin mọi tội lỗi được tha thứ nhân danh Người…"
+[1087] Cưỡng hiếp
+[1088] Bỏ qua
+[1089] Cưỡng hiếp
+[1090] Bỏ qua
+[1091] Cưỡng hiếp
+[1092] Bỏ qua
+[1093] Cưỡng hiếp
+[1094] Bỏ qua
+[1095] Bạn đã tàn phá nữ tu!
+[1096] Độ dã thú tăng 1!
+[1097] Bệnh viện
+[1098] Nha sĩ trong làng⤦"Ơ? Cậu là cô gái trong làng phải không?"
+[1099] Bạn⤦"Ơ? À, vâng"
+[1100] Nha sĩ trong làng⤦"Ở đây chỉ có bệnh viện thôi đấy⤦Đây là làng quê. Nếu lên⤦làng dưới lâu đài,⤦thế nào? Cậu thích chơi với cái này không?"
+[1101] Bạn⤦"Khu phố dưới lâu đài?"
+[1102] Nha sĩ trong làng⤦"Ơ? Cậu là cô gái trong làng phải không?"
+[1103] Bạn⤦"Hừm…chắc họ sẽ tàn phá gái, nên⤦ta sẽ thử"
+[1104] Nha sĩ trong làng⤦"Ở đây chỉ có bệnh viện thôi đấy⤦Đây là làng quê. Nếu lên⤦làng dưới lâu đài,⤦thế nào? Cậu thích chơi với cái này không?"
+[1105] Bạn⤦"Này! Im đi, thật đấy"
+[1106] Nha sĩ trong làng⤦"Ơ? Cậu là cô gái trong làng phải không?"
+[1107] Nha sĩ trong làng⤦"Ở đây chỉ có bệnh viện thôi đấy⤦Đây là làng quê. Nếu lên⤦làng dưới lâu đài,⤦thế nào? Cậu thích chơi với cái này không?"
+[1108] Người dân⤦"Mỗi lần đi bộ, đầu gối tôi lại đau.⤦Không có cách nào à"
+[1109] Người dân⤦"Giáo sư lúc nào cũng vui vẻ nói chuyện với tôi, nên⤦dù chẳng có việc gì, tôi vẫn đến nói chuyện⤦với ông ấy"
+[1110] Bệnh viện
+[1111] Bệnh viện tầng B2
+[1112] Người dân⤦"Bệnh viện này tốt thật đấy.⤦Nó mà mất thì tôi không sống nổi"
+[1113] Bệnh viện tầng B1
+[1114] Quán trọ
+[1115] Bà chủ quán trọ⤦"Chào mừng…lữ khách"
+[1116] Bạn⤦(A…cái âm đạo miệng của cô ta trông ngon thật!)
+[1117] Bú
+[1118] Bỏ qua
+[1119] Bà chủ quán trọ⤦"Chào mừng…lữ khách"
+[1120] Bú
+[1121] Bỏ qua
+[1122] Bà chủ quán trọ⤦"Chào mừng…lữ khách"
+[1123] Bú
+[1124] Bỏ qua
+[1125] Bạn đã bú bà chủ quán trọ!
+[1126] Độ dã thú tăng 1!
+[1127] Quán trọ tầng 2
+[1128] Ông chủ quán trọ⤦"Vợ ta là một mỹ nhân thật đấy, phải không?⤦Ngươi không được chạm vào cô ấy đâu nhé. Ha ha ha!"
+[1129] Bạn⤦"Wooh hehh.. Ta vừa bắn hết tinh dịch ra rồi"
+[1130] Ông chủ quán trọ⤦"Vợ ta là một mỹ nhân thật đấy, phải không?⤦Ngươi không được chạm vào cô ấy đâu nhé. Ha ha ha!"
+[1131] Khách trọ⤦"Oaah!?"
+[1132] Phủ đầy tinh dịch
+[1133] Bỏ qua
+[1134] Khách trọ⤦"Oaah!?"
+[1135] Phủ đầy tinh dịch
+[1136] Bỏ qua
+[1137] Ngươi đã bắn đầy tinh dịch lên bà chủ quán trọ!
+[1138] Độ thú tính tăng lên 1!
+[1139] Cửa hàng dụng cụ
+[1140] Cửa hàng dụng cụ⤦"Hoan nghênh! Ngươi cần mua dụng cụ gì ⤦không. Cứ xem quanh đây nhé"
+[1141] Cậu bé⤦"Ngươi có biết viên đá xanh quý hiếm nào không?"
+[1142] Bạn⤦"Lựa chọn! Ta không trả lời được!"
+[1143] Biết
+[1144] Không biết
+[1145] Ngươi quyết định phớt lờ khẩu súng!
+[1146] Cậu bé⤦"Này. Chán thật đấy"
+[1147] Ngươi quyết định phớt lờ khẩu súng!
+[1148] Cậu bé⤦"Cô ấy không thích nữ ma vương.⤦Không hiểu vì sao nữa"
+[1149] Cậu bé⤦"Ngươi có biết viên đá xanh quý hiếm nào không?"
+[1150] Biết
+[1151] Không biết
+[1152] Ngươi quyết định phớt lờ khẩu súng!
+[1153] Cậu bé⤦"Này. Chán thật đấy"
+[1154] Ngươi quyết định phớt lờ khẩu súng!
+[1155] Cậu bé⤦"Cô ấy không thích nữ ma vương.⤦Không hiểu vì sao nữa"
+[1156] Cửa hàng vũ khí
+[1157] Phòng vũ khí⤦"Hoan nghênh! Bọn ta có cả một bộ sưu tập ⤦lớn đủ loại vũ khí⤦và trang bị phòng hộ ở đây!"
+[1158] Phòng vũ khí⤦"Chuyện này chỉ giữa hai ta thôi nhé…"
+[1159] Phòng vũ khí⤦"Công chúa dễ thương cực kỳ, phải không?!⤦Ta là thành viên fan club đấy!"
+[1160] Bạn⤦"Ta đã thưởng thức cái lỗ của thần tượng ⤦ngươi rồi. Hì hì"
+[1161] Bạn⤦"Hô! Hô! …Vậy để ta cưỡng hiếp thần tượng⤦của ngươi nhé?"
+[1162] Phòng vũ khí⤦"Hoan nghênh! Bọn ta có cả một bộ sưu tập ⤦lớn đủ loại vũ khí⤦và trang bị phòng hộ ở đây!"
+[1163] Phòng vũ khí⤦"Chuyện này chỉ giữa hai ta thôi nhé…"
+[1164] Phòng vũ khí⤦"Công chúa dễ thương cực kỳ, phải không?!⤦Ta là thành viên fan club đấy!"
+[1165] Lính⤦"Hả? Ngươi chỉ xem thôi à?"
+[1166] Lính⤦"Bọn ta đang vô cùng khó khăn vì chiến tranh,⤦và ta không có tiền mua trang bị ⤦phòng hộ…"
+[1167] Bạn⤦"Này! Có ai thèm nghe ngươi nói đâu"
+[1168] Lính⤦"Hả? Ngươi chỉ xem thôi à?"
+[1169] Lính⤦"Bọn ta đang vô cùng khó khăn vì chiến tranh,⤦và ta không có tiền mua trang bị ⤦phòng hộ…"
+[1170] Cửa hàng vũ khí tầng 2
+[1171] Người dân⤦"Này! Ngươi có biết không?"
+[1172] Bạn⤦"Khụ! Lại cái lựa chọn đó nữa?!⤦Đúng là câu trả lời vô dụng!"
+[1173] Có
+[1174] Không
+[1175] Người dân⤦"Này! Ngươi thính tai thật"
+[1176] Bạn⤦"Biết làm sao được!"
+[1177] Người dân⤦"Ngươi cần giấy phép mới vào được lâu đài.⤦Mấy gã trong quán rượu có thể bán cho ngươi⤦một tờ giấy thông hành"
+[1178] Người dân⤦"Giữ bí mật chuyện này nhé?"
+[1179] Bạn⤦"Hô! Hô!..."
+[1180] Người dân⤦"Này! Ngươi có biết không?"
+[1181] Có
+[1182] Không
+[1183] Người dân⤦"Này! Ngươi thính tai thật"
+[1184] Người dân⤦"Ngươi cần giấy phép mới vào được lâu đài.⤦Mấy gã trong quán bar sẽ bán cho ngươi ⤦một tờ giấy thông hành"
+[1185] Người dân⤦"Giữ bí mật chuyện này nhé?"
+[1186] Nhà riêng
+[1187] Thuyền trưởng⤦"Vùng biển phía Nam chẳng ra gì cả"
+[1188] Thuyền trưởng⤦"Biển xanh giờ đã hóa thành biển đen"
+[1189] Thuyền trưởng⤦"Đến sinh vật cũng chẳng sống nổi ở đó.⤦Loài người có lẽ sắp đến ngày tàn…"
+[1190] Quán bar
+[1191] Ông chủ⤦"Hoan nghênh! Vì lũ quái vật mà⤦bọn ta mất bao nhiêu khách.⤦Ngươi góp chút doanh thu được không? Ha ha ha"
+[1192] Khách⤦"Cô gái làng chơi Honey-chan. Hôm nay⤦cô ta có ở đây không…?"
+[1193] Khách⤦"Bình thường thì có, nhưng…"
+[1194] Bạn⤦(Nếu ta đến thường xuyên, biết đâu lại gặp được cô ta?)
+[1195] Khách⤦"Cô gái làng chơi Honey-chan. Hôm nay⤦Ồ, cô ta ở đây! Dễ thương quá, phải không?"
+[1196] Bạn⤦"Hì hì.. Ta sẽ cưỡng hiếp cô ta ngay trước ⤦mắt ngươi"
+[1197] Khách⤦"Cô gái làng chơi Honey-chan. Hôm nay⤦cô ta có ở đây không…?"
+[1198] Khách⤦"Bình thường thì có, nhưng…"
+[1199] Khách⤦"Cô gái làng chơi Honey-chan. Hôm nay⤦Ồ, cô ta ở đây! Dễ thương quá, phải không?"
+[1200] Khách⤦"Cô gái làng chơi Honey-chan. Hôm nay⤦cô ta có ở đây không…?"
+[1201] Khách⤦"Bình thường thì có, nhưng…"
+[1202] Gã khả nghi⤦"…"
+[1203] Gã khả nghi⤦"…"
+[1204] Gã khả nghi⤦"Ngươi nghe lão già kia nói rồi?"
+[1205] Bạn⤦(Ta còn chưa hỏi mà hắn đã nói luôn…)
+[1206] Gã khả nghi⤦"Ngươi muốn giấy thông hành, phải không?⤦Được, vậy ta bán cho ngươi với giá 10.000G"
+[1207] Bạn⤦(Hắn nói trước cả khi ta kịp biết…⤦Gã này có điện thoại di động à?)
+[1208] Bạn⤦(Dù sao thì, nếu lục soát người chúng, ⤦ngươi sẽ có được nó)
+[1209] Gã khả nghi⤦"…"
+[1210] Bạn⤦"A…đây rồi…lấy được rồi!"
+[1211] Đã lấy được giấy thông hành vào lâu đài!
+[1212] Gã khả nghi⤦"…"
+[1213] Gã khả nghi⤦"Ngươi nghe lão già kia nói rồi?"
+[1214] Gã khả nghi⤦"Ngươi muốn giấy thông hành, phải không?⤦Được, vậy ta bán cho ngươi với giá 10.000G"
+[1215] Honey-chan⤦"Chào anh bạn!⤦Anh muốn chơi với em không?"
+[1216] Honey-chan⤦"Anh hiểu 'chơi' là gì rồi đấy chứ?"
+[1217] Honey-chan⤦"Hứ! Hứ!.. Nó 'sướng' thật đấy"
+[1218] Honey-chan⤦"Giá có hơi⤦cao một chút, nhưng…"
+[1219] Honey-chan⤦"Thế nào?"
+[1220] Chơi
+[1221] Không chơi
+[1222] Honey-chan⤦"Hứ! Được rồi, vậy 50.000G nhé?"
+[1223] Honey-chan⤦"Á á…em không có đủ tiền⤦Để lần sau nhé?"
+[1224] Honey-chan⤦"Ơ..tiếc thật…"
+[1225] Honey-chan⤦"Chơi với em sẽ sướng lắm đấy ⤦anh biết không?"
+[1226] Honey-chan⤦"Nếu anh đổi ý,⤦thì nói với em nhé?"
+[1227] Honey-chan⤦"Chào anh bạn!⤦Anh muốn chơi với em không?"
+[1228] Bạn⤦"Ngoại hình khiêu dâm thật…!⤦Con này đáng để cưỡng hiếp!"
+[1229] Cưỡng hiếp
+[1230] Bỏ qua
+[1231] Honey-chan⤦"Chào anh bạn!⤦Anh muốn chơi với em không?"
+[1232] Bạn⤦"Vẫn như mọi khi, cô lại ăn mặc y như ⤦một con đĩ thả thính thật sự!⤦Ta đến đây để xơi hàng miễn phí như thường lệ"
+[1233] Cưỡng hiếp
+[1234] Bỏ qua
+[1235] Honey-chan⤦"Chào anh bạn!⤦Anh muốn chơi với em không?"
+[1236] Cưỡng hiếp
+[1237] Bỏ qua
+[1238] Ngươi đã cưỡng hiếp Honey-chan!
+[1239] Độ thú tính tăng lên 1!
+[1240] Nhà riêng
+[1241] Người dân⤦"Đúng vậy. Người ta nói rằng vì ác ma ⤦xuất hiện, đất đai của vương quốc này ⤦đang cạn kiệt dần"
+[1242] Người dân⤦"Biết đâu công chúa, người đã từng ⤦chiến đấu đến chết với ác ma trong quá khứ ⤦sẽ làm gì đó để cứu bọn ta…?"
+[1243] Biệt thự
+[1244] Quản gia⤦"Hoan nghênh đến biệt thự của bọn ta⤦Rất mừng vì ngươi đã đến"
+[1245] Quản gia⤦"Nếu ngươi tìm chủ nhân, hãy lên ⤦cầu thang phía trước, ngươi sẽ thấy ông ta ⤦trong căn phòng ngay trước mắt
+[1246] Nhà ăn của biệt thự
+[1247] Biệt thự
+[1248] Biệt thự
+[1249] Lính gác⤦"Này! Đừng ăn vặt nữa!"
+[1250] Biệt thự tầng 2
+[1251] Chủ nhân biệt thự⤦"Ta là chủ nhân ngôi nhà này"
+[1252] Chủ nhân biệt thự⤦"Ta không thể tiếp đãi ngươi nhiều,⤦nhưng cứ ngồi nghỉ cho thoải mái"
+[1253] Bạn⤦"Ta nghĩ ngươi đang chơi game, nhưng bị ⤦cái gã lai lịch mờ ám này bảo 'ngồi nghỉ' ⤦thì chẳng lạ lắm sao?⤦Ta không thích kiểu này…"
+[1254] Chủ nhân biệt thự⤦"Ta là chủ nhân ngôi nhà này"
+[1255] Chủ nhân biệt thự⤦"Ta không thể tiếp đãi ngươi nhiều,⤦nhưng cứ ngồi nghỉ cho thoải mái"
+[1256] Biệt thự tầng hầm 1
+[1257] Quản gia nữ⤦Ơ? Ngươi làm gì ở đây?⤦Hô! Hô! Hô! Ngươi lạc đường à?"
+[1258] Lâu đài
+[1259] Đến làng Artoda
+[1260] Đến thị trấn ngầm
+[1261] Không đi đâu cả
+[1262] Đến làng Artoda
+[1263] Đến thị trấn ngầm
+[1264] Đến lâu đài ác ma
+[1265] Không đi đâu cả
+[1266] Lính gác cổng⤦"Ai không có việc thì ⤦không được qua cổng lâu đài"
+[1267] Lính gác cổng⤦"Hử!? Ngươi có ⤦giấy thông hành không?"
+[1268] Lính gác cổng⤦"Nếu có thì vào đi!"
+[1269] Lính gác cổng⤦"Vào đi!"
+[1270] Lính⤦"Nhìn trời kìa. Mây đang kéo đến"
+[1271] Lính⤦"Hà!..Rồng của quân ác ma đang⤦lượn lờ trên trời. Đáng sợ thật"
+[1272] Đến làng Artoda
+[1273] Đến thị trấn ngầm
+[1274] Không đi đâu cả
+[1275] Đến làng Artoda
+[1276] Đến thị trấn ngầm
+[1277] Đến lâu đài ác ma
+[1278] Không đi đâu cả
+[1279] Đến làng Artoda
+[1280] Đến thị trấn ngầm
+[1281] Không đi đâu cả
+[1282] Đến làng Artoda
+[1283] Đến thị trấn ngầm
+[1284] Đến lâu đài ác ma
+[1285] Không đi đâu cả
+[1286] Đến làng Artoda
+[1287] Đến thị trấn ngầm
+[1288] Không đi đâu cả
+[1289] Đến làng Artoda
+[1290] Đến thị trấn ngầm
+[1291] Đến lâu đài ác ma
+[1292] Không đi đâu cả
+[1293] Đến làng Artoda
+[1294] Đến thị trấn ngầm
+[1295] Không đi đâu cả
+[1296] Đến làng Artoda
+[1297] Đến thị trấn ngầm
+[1298] Đến lâu đài ác ma
+[1299] Không đi đâu cả
+[1300] Biệt thự tầng 2
+[1301] Vợ chủ nhân⤦"Ông chủ là người rất giỏi giang.⤦Việc làm ăn của ông ấy phát đạt đến mức⤦ông ấy có thể
+[1302] Người hầu gái⤦"Áaa…đây rồi…"
+[1303] Người hầu gái⤦"Tôi rất xin lỗi bà…⤦Hình như tôi đã làm đổ thứ gì đó…"
+[1304] Người hầu gái⤦"…Xin lỗi bà. Tôi sẽ lau ngay ⤦và mang thêm trà cho bà…"
+[1305] Cưỡng hiếp
+[1306] Bỏ qua
+[1307] Cưỡng hiếp
+[1308] Bỏ qua
+[1309] Cưỡng hiếp
+[1310] Bỏ qua
+[1311] Cưỡng hiếp
+[1312] Bỏ qua
+[1313] Cưỡng hiếp
+[1314] Bỏ qua
+[1315] Ngươi đã cưỡng hiếp cô hầu gái!
+[1316] Độ thú tính tăng lên 1!
+[1317] Biệt thự tầng 2
+[1318] Biệt thự tầng hầm 1
+[1319] Lâu đài tầng 1
+[1320] Lính⤦"Aaa…ta bận quá. ⤦Không có ai giúp ta à?"
+[1321] Bà lão⤦"Đây là kho.⤦Ta dùng nó để chứa lương thực"
+[1322] Bà lão⤦"Ngươi đâu có việc gì ở đây, phải không?"
+[1323] Lính⤦"Ư! Ư⤦Khốn thật…cái con ác ma đó..quân của nó ⤦mạnh quá"
+[1324] Lính⤦"Ngày qua ngày, lũ quái vật càng ⤦mạnh hơn. Càng ngày càng nhiều ⤦lính của bọn ta bị thương"
+[1325] Bọn họ mải ăn nên không ⤦để ý.
+[1326] Bà lão⤦"Ơ? Ngươi ăn vặt đấy à?"
+[1327] Bạn⤦(Không nghe thấy gì)
+[1328] Bà lão⤦"Hô! Hô! Hô! Ngươi phát hiện ra ta rồi⤦Ta sẽ chia nửa"
+[1329] Bạn⤦"A! Bị cắt rồi!"
+[1330] Bà lão⤦"Ơ? Ngươi ăn vặt đấy à?"
+[1331] Bà lão⤦"Hô! Hô! Hô! Ngươi phát hiện ra ta rồi⤦Ta sẽ chia nửa"
+[1332] Lâu đài tầng 2
+[1333] Cậu bé⤦"Người ta nói ác ma là con gái"
+[1334] Cậu bé⤦"Người ta nói mọi chuyện đều là về ⤦con gái của ác ma"
+[1335] Bạn⤦"Hà! Con gái…ta mừng vì ngươi đã nói cho ta biết"
+[1336] Cậu bé⤦"Người ta nói ác ma là con gái"
+[1337] Cậu bé⤦"Người ta nói mọi chuyện đều là về ⤦con gái của ác ma"
+[1338] Lính⤦"Chừng nào bệ hạ còn sống, bọn ta, ⤦đội kỵ binh, sẽ tràn vào ⤦lâu đài ác ma bất cứ lúc nào"
+[1339] Lính⤦"Bệ hạ, để bảo vệ đất nước,⤦đã gia nhập kỵ binh!"
+[1340] Lính⤦"Hử! Ngươi là lính mới à? ⤦Ta chưa thấy mặt ngươi ⤦bao giờ"
+[1341] Lính⤦"Hiện giờ bọn ta đang bị quân ⤦ác ma ép sát. Bệ hạ, ⤦người phải hiểu điều này…"
+[1342] Lính⤦"Không chỉ thế, công chúa còn nói ⤦rằng cô ấy sẽ tiêu diệt ác ma.⤦Mong ngươi đừng có lẫn lộn
+[1343] Lính⤦"Đánh nhau thì nên để cho lũ ⤦chuyên nghiệp như bọn ta"
+[1344] Lính⤦"Có vẻ ổn đấy!"
+[1345] Lâu đài tầng 3
+[1346] Nữ hoàng⤦"Để tính chuyện tương lai của đất nước,⤦con gái ta..nói rằng nó sẽ ⤦tự mình ra trận"
+[1347] Nữ hoàng⤦"Là một nữ hoàng, đó là vinh dự lớn lao… ⤦Hoàng tộc đang cho dân chúng thấy ⤦tinh thần yêu nước.
+[1348] Nữ hoàng⤦"Quốc vương, cha của nó, cũng nói ⤦'đó là chính nghĩa' ngoài miệng, nhưng…⤦chắc ông ấy không nghĩ vậy"
+[1349] Nữ hoàng⤦"Từ phòng bên cạnh, ta nghe thấy tiếng ⤦khóc yếu ớt của ông ấy…và đó là ⤦kiểu như ta
+[1350] Nữ hoàng⤦"Ta đã từng chiến đấu với con ác ma đó, ⤦ngươi biết đấy"
+[1351] Nữ hoàng⤦"Chúng thật sự rất mạnh, và⤦nhiều lần ta đã nghĩ 'mình có thể ⤦sẽ không qua nổi'"
+[1352] Nữ hoàng⤦"Nhưng, nếu có đồng đội tin cậy bên cạnh,⤦thì ta đã có thể hạ được ác ma"
+[1353] Nữ hoàng⤦"Ta mong nó có được những ⤦đồng đội như thế…"
+[1354] Nữ hoàng⤦"..Con bé đó..thật đáng lo…⤦Ta là một nữ hoàng thất bại sao?"
+[1355] Nữ hoàng⤦"Để tính chuyện tương lai của đất nước,⤦con gái ta..nói rằng nó sẽ ⤦tự mình ra trận"
+[1356] Nữ hoàng⤦"Là một nữ hoàng, đó là vinh dự lớn lao… ⤦Hoàng tộc đang cho dân chúng thấy ⤦tinh thần yêu nước.
+[1357] Cưỡng hiếp
+[1358] Bỏ qua
+[1359] Bạn⤦"Xin lỗi vì cắt ngang câu chuyện hay thế, ⤦nhưng ta nhét dương vật vào được không?"
+[1360] Nữ hoàng⤦"…để tính chuyện tương lai của đất nước⤦con gái ta..nói rằng nó sẽ ⤦tự mình ra trận"
+[1361] Cưỡng hiếp
+[1362] Bỏ qua
+[1363] Bạn⤦"Này! Ta đang nói chuyện đấy.⤦Chắc âm đạo của bà ướt rồi chứ?"
+[1364] Bạn⤦"Dù bà có tỏ vẻ sang quý đến đâu,⤦thì dục vọng muốn được ⤦gieo giống của đàn bà cũng không đổi"
+[1365] Bạn⤦"Nào! Chổng mông lên…ta muốn ⤦gieo giống vào bà…!"
+[1366] Cưỡng hiếp
+[1367] Bỏ qua
+[1368] Ngươi đã cưỡng hiếp nữ hoàng!
+[1369] Độ thú tính tăng lên 1!
+[1370] Công chúa⤦"Mẹ..ý con là bệ hạ⤦Con cứ nghe nói rằng trong quá khứ ⤦mẹ đã vật lộn với ác ma"
+[1371] Công chúa⤦"Quân của ác ma không chỉ xâm lấn ⤦đất nước ta mà còn tràn vào ⤦các làng lân cận.
+[1372] Công chúa⤦"Chúng ta không thể nào để chúng ⤦làm những điều khủng khiếp như vậy!"
+[1373] Công chúa⤦"Chúng ta sẽ tự tay bảo vệ đất nước ⤦của mình. Nói cách khác, ⤦kể cả khi con phải đi tấn công
+[1374] Công chúa⤦"Vì lý do đó,⤦con cần mẹ giúp con!"
+[1375] Công chúa⤦"Bọn ta có mấy ngàn lính đã qua huấn luyện ⤦trong quân đội quốc gia. Kể cả không tính ⤦dân quân bảo vệ thị trấn,
+[1376] Công chúa⤦"Bọn ta sẽ phòng thủ vững chắc ⤦trước các đợt tấn công của chúng,⤦để mẹ có thể lẻn ra sau lưng quân địch"
+[1377] Công chúa⤦"…tất nhiên, hãy đi cùng con"
+[1378] Công chúa⤦"Bọn ta nhất định sẽ ⤦đẩy lùi các đợt tấn công của ác ma!"
+[1379] Cưỡng hiếp
+[1380] Bỏ qua
+[1381] Cưỡng hiếp
+[1382] Bỏ qua
+[1383] Cưỡng hiếp
+[1384] Bỏ qua
+[1385] Cưỡng hiếp
+[1386] Bỏ qua
+[1387] Ngươi đã cưỡng hiếp công chúa!
+[1388] Độ thú tính tăng lên 1!
+[1389] Ông lão⤦"Ta là ông nội của công chúa"
+[1390] Ông lão⤦"Con bé trông dễ thương vậy, nhưng thật ra ⤦nó cứng cỏi đến tận xương tủy"
+[1391] Ông lão⤦"Nó thật sự được nuôi dạy tử tế"
+[1392] Bạn⤦"Hì! Công chúa được nuôi dạy tử tế sẽ bị ⤦cây thịt được nuôi dạy tử tế của ta ⤦cưỡng hiếp"
+[1393] Ông lão⤦"Ta là ông nội của công chúa"
+[1394] Ông lão⤦"Con bé trông dễ thương vậy, nhưng thật ra ⤦nó cứng cỏi đến tận xương tủy"
+[1395] Ông lão⤦"Nó thật sự được nuôi dạy tử tế"
+[1396] Quốc vương⤦"Thật lòng thì ta sợ ác ma.⤦Tuy nhiên, là quốc vương một nước, ⤦ta không thể nói thế trước công chúng"
+[1397] Quốc vương⤦"Xin lỗi. Ngươi hãy quên cái tuyên bố ⤦yếu ớt đó đi"
+[1398] Em trai công chúa⤦"Con sẽ chiến đấu cùng chị gái!"
+[1399] Bạn⤦"Hể! Nói gì thế? Ngươi đến lông ⤦còn chưa mọc.⤦Sao trẻ con lại chen vào"
+[1400] Em trai công chúa⤦"Con muốn bảo vệ chị gái yêu quý!"
+[1401] Bạn⤦"Hể! Ta thì chỉ định cưỡng hiếp ⤦cái cô chị yêu quý đó của ngươi thôi"
+[1402] Em trai công chúa⤦"Con sẽ chiến đấu cùng chị gái!"
+[1403] Em trai công chúa⤦"Con muốn bảo vệ chị gái yêu quý!"
+[1404] Lâu đài ác ma
+[1405] Đến thị trấn ngầm
+[1406] Đến lâu đài
+[1407] Không đi đâu cả
+[1408] Quái vật⤦"Hử! Ngươi là kiểu người ⤦rất quỷ quái"
+[1409] Quái vật⤦"Ngươi đúng là có phẩm chất ⤦để làm quái vật!⤦Ngươi được vào!"
+[1410] Quái vật⤦"Nhưng ngươi vẫn chưa có ⤦đủ độ thú tính"
+[1411] Đến thị trấn ngầm
+[1412] Đến lâu đài
+[1413] Không đi đâu cả
+[1414] Đến thị trấn ngầm
+[1415] Đến lâu đài
+[1416] Không đi đâu cả
+[1417] Đến thị trấn ngầm
+[1418] Đến lâu đài
+[1419] Không đi đâu cả
+[1420] Đến thị trấn ngầm
+[1421] Đến lâu đài
+[1422] Không đi đâu cả
+[1423] Trong lâu đài ác ma
+[1424] Ác ma nữ⤦"Oa ha ha ha! Mừng vì có người đến!"
+[1425] Ác ma nữ⤦"Ngươi phải được khen vì đã ⤦sống sót và đứng được ⤦trước mặt ta!"
+[1426] Ác ma nữ⤦"Vậy! Mạng ngươi sẽ ⤦kết thúc ở đây!"
+[1427] Ác ma nữ⤦"Ta sẽ ăn nội tạng của ngươi, để lại ⤦dấu vết khiến ngươi ⤦không thể hồi phục!"
+[1428] Ác ma nữ⤦"Hả? Ngươi sẽ van xin mạng sống?⤦Hay sẽ chống cự đến cùng?"
+[1429] Ác ma nữ⤦"Hmm…khôn đấy…"
+[1430] Ác ma nữ⤦"Lát nữa hãy quay lại…⤦Ta không buồn ra tay với ⤦một đứa non choẹt thế này…"
+[1431] Ác ma nữ⤦"Oa ha ha ha! Mừng vì có người đến!"
+[1432] Bạn⤦"…cô thật là khiêu dâm…đúng chất ác ma.."
+[1433] Ác ma nữ⤦"Ngươi phải được khen vì đã ⤦sống sót và đứng được ⤦trước mặt ta!"
+[1434] Bạn⤦"…cô…định cưỡng hiếp luôn cả con này à?"
+[1435] Cưỡng hiếp
+[1436] Bỏ qua
+[1437] Bạn⤦"A. Cái gì thế? Khi ta đến gần cô ⤦ta ngửi thấy mùi phụ nữ nồng nặc"
+[1438] Ác ma nữ⤦"Mừng vì có người đến …!"
+[1439] Bạn⤦"Sao thế? Mặt cô đỏ à?⤦Chỉ nhìn mặt ta thôi là cô biết chuyện gì ⤦sắp xảy ra với mình rồi chứ?"
+[1440] Ác ma nữ⤦"Ngươi phải được khen vì đã ⤦sống sót và đứng được ⤦trước mặt ta!"
+[1441] Bạn⤦"Ta cũng đang 'dựng đứng' đây…"
+[1442] Ác ma nữ⤦"…!"
+[1443] Bạn⤦"Hì hì…đó là phản ứng khi thấy ⤦dương vật cương cứng của ta à?⤦Vậy là cô thích nữ ma vương rồi!"
+[1444] Cưỡng hiếp
+[1445] Bỏ qua
+[1446] Vậy ngươi cũng đã thành ác ma rồi!!!\
+[1447] Giọng nói bí ẩn⤦"Ngươi đang trở về thực tại"
+[1448] chuồng ngựa
+[1449] "Bíp
+[1450] "Bíp
+[1451] "Bíp
+[1452] "Bíp
+[1453] Trưởng trại chăn nuôi⤦"Vợ ta chăm bò còn ta chăm ⤦ngựa"
+[1454] Trưởng trại chăn nuôi⤦"Tay vắt sữa của vợ ta đúng là một nghệ thuật"
+[1455] Bạn⤦"Hô! Hô! Biết đâu ta sẽ nhờ cô ấy vắt sữa ⤦cả dương vật của ta"
+[1456] Trưởng trại chăn nuôi⤦"Vợ ta chăm bò còn ta chăm ⤦ngựa"
+[1457] Trưởng trại chăn nuôi⤦"Tay vắt sữa của vợ ta đúng là một nghệ thuật"
+[1458] Không biết từ lúc nào, ta đã ngủ thiếp đi.
+[1459] Cảm giác như ta vừa có một giấc mơ thật tuyệt, ⤦nhưng…⤦ta không nhớ nó là gì.
+[1460] …Hể! Này! Này!⤦Chắc chắn là mộng tinh rồi, phải không!?
+[1461] Nhiều thế này…chắc ta bắn quá nhiều…!
+[1462] …Hà…
+[1463] Biết sao được. Phải giặt quần thôi.
+[1464] END\|\|\|\|\^

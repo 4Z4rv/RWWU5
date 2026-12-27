@@ -1,0 +1,419 @@
+[1]Chuyển sinh thành NPC ~ Xuất thật nhiều trong game ~
+[2]G
+[3]Giáp thường
+[4]Vật lý
+[5]Vũ khí
+[6]Ma pháp
+[7]Rìu
+[8]Cấp độ
+[9]Lv
+[10]HP
+[11]HP
+[12]MP
+[13]MP
+[14]TP
+[15]TP
+[16]Điểm kinh nghiệm
+[17]EXP
+[18]Chiến đấu
+[19]Bỏ chạy
+[20]Tấn công
+[21]Phòng thủ
+[22]Vật phẩm
+[23]Kỹ năng
+[24]Trang bị
+[25]Chỉ số
+[26]Sắp xếp lại
+[27]Lưu
+[28]Thoát game
+[29]Tùy chọn
+[30]Vũ khí
+[31]Giáp
+[32]Vật quan trọng
+[33]Trang bị
+[34]Trang bị mạnh nhất
+[35]Tháo tất cả
+[36]Từ đầu
+[37]Chơi tiếp
+[38]Về màn hình chính
+[39]Thoát
+[40]Mua
+[41]Bán
+[42]HP tối đa
+[43]MP tối đa
+[44]Sức tấn công
+[45]Sức phòng thủ
+[46]Sức ma pháp
+[47]Phòng ma pháp
+[48]Nhanh nhẹn
+[49]Khéo léo
+[50]Tỷ lệ trúng
+[51]Tỷ lệ né
+[52]Luôn chạy nhanh
+[53]Ghi nhớ lệnh
+[54]Giao diện cảm ứng
+[55]Âm lượng BGM
+[56]Âm lượng BGS
+[57]Âm lượng ME
+[58]Âm lượng SE
+[59]Số lượng đang có
+[60]Hiện tại %1
+[61]Đến %1 tiếp theo
+[62]Lưu vào tệp nào?
+[63]Tải tệp nào?
+[64]Tệp
+[65]Tự động lưu
+[66]Bọn %1
+[67]%1 xuất hiện!
+[68]%1 ra đòn trước!
+[69]%1 bị đánh úp!
+[70]%1 đã bỏ chạy!
+[71]Nhưng không thể chạy thoát!
+[72]%1 thắng trận!
+[73]%1 đã thua trận.
+[74]Nhận được %2 của %1!
+[75]Nhận được %1\G tiền!
+[76]Nhận được %1!
+[77]%1 tăng %2 lên %3!
+[78]Học được %1!
+[79]%1 dùng %2!
+[80]Đòn chí mạng!!
+[81]Đòn cực đau!!
+[82]%1 nhận %2 sát thương!
+[83]%2 của %1 hồi phục %3!
+[84]%2 của %1 tăng %3!
+[85]%2 của %1 giảm %3!
+[86]%1 bị cướp mất %3 %2!
+[87]%1 không nhận sát thương!
+[88]Trượt! %1 không nhận sát thương!
+[89]Gây %2 sát thương lên %1!
+[90]%2 của %1 hồi phục %3!
+[91]%2 của %1 tăng %3!
+[92]%2 của %1 giảm %3!
+[93]Cướp được %3 %2 của %1!
+[94]Không gây được sát thương lên %1!
+[95]Trượt! Không gây được sát thương lên %1!
+[96]%1 né được đòn!
+[97]%1 triệt tiêu ma pháp!
+[98]%1 phản lại ma pháp!
+[99]%1 phản công!
+[100]%1 đã che chắn cho %2!
+[101]%2 của %1 tăng lên!
+[102]%2 của %1 giảm xuống!
+[103]%2 của %1 trở về như cũ!
+[104]Không có tác dụng với %1!
+[105]Nhân vật chính
+[106]HTML FIVE PLUGIN
+[107]-----Tiền vệ-----
+[108]Dân làng
+[109]Tấn công
+[110] tấn công!
+[111]-----Hồi phục-----
+[112]Bình thuốc
+[113]Hồi phục 250 điểm HP.
+[114]-----Rìu-----
+[115]Rìu đồng
+[116]【Rìu】Chiến phủ làm bằng đồng đỏ.
+[117]-----Giáp (giáp nhẹ)-----
+[118]Áo vải
+[119]【Giáp nhẹ】Áo vải thoáng khí.
+[120]Mất khả năng chiến đấu
+[121] gục ngã!
+[122] đã bị hạ!
+[123] đứng dậy!
+[124]Phòng thủ
+[125]Người hướng dẫn: Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[126]Nghĩ là làm gì cũng được thì lại càng phân vân.⤦Trước hết cứ xin phép sờ ngực cái đã.
+[127]Cảm giác da thịt thật đến mức rùng mình.⤦Tôi kéo núm vú, thấy hình như nó cứng lên thật.
+[128]Người hướng dẫn: Ư! Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[129]Gì thế? Bị véo núm vú nên phản ứng à?
+[130]Nhân vật chính: Chị nói sai thoại rồi đấy, đã là NPC thì không được⤦nói sai thoại chứ.
+[131]Người hướng dẫn: Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[132]Cái kiểu nói lại để chữa cháy trông hơi dễ thương.⤦Tôi tăng lực bóp ngực.
+[133]Người hướng dẫn: Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[134]Ơ, phản ứng nhạt đi rồi. Thật ra là đang chống cự à?
+[135]Tôi vén váy lên, lột quần lót ra.
+[136]Nhân vật chính: Thật á! Có đầy đủ luôn……!
+[137]Chà đầu dương vật vào âm đạo mà day, thứ giống dâm thủy trào ra.
+[138]Chỉ là NPC thôi mà cứ như đang bảo "mời anh làm tới đi".⤦Vậy thì khỏi khách sáo.
+[139]Tôi như cạy mở cái lỗ chặt khít ấy,⤦đâm mạnh dương vật vào.
+[140]Nhân vật chính: Ối…… kinh thật…… hàng thật luôn.
+[141]Người hướng dẫn: Ư, đ-đã quá……♡ Ch-chàoo mừng quý khách……⤦Đây là, thị trấn Sepahan đấy……♡
+[142]Nhân vật chính: Cái được chào mừng có phải thị trấn Sepahan đâu,⤦mà là trong âm đạo chị đấy chứ.⤦Dạy thông tin sai là không được đâu nha.
+[143]Ướt nhẹp thế nên vào dễ, mà lúc rút ra thì⤦nó bám chặt lấy dương vật.
+[144]Cái này sướng vãi ra mất!
+[145]Nhân vật chính: Mặt thì tỉnh bơ mà người thì thật thà ghê.⤦Âm đạo chị đang bảo "em mê dương vật lắm" đấy.
+[146]Người hướng dẫn: Ư…ư! Đ-đã quá~♡ Ch-chàoo mừng quý kháách~♡⤦Đ-đây, đây, đây là! Seba, s-s-, thị trấn Sepahan đấy~♡
+[147]Nhân vật chính: Nói có ra hồn nữa đâu w
+[148]Tôi ấn hông, húc lên như muốn đẩy tử cung lên.
+[149]Người hướng dẫn: Ư!! Đ-đã quáá~♡ Chààào mừng quý kháách!♡⤦Đây là thị trấn Sepahaaan đấy~♡
+[150]Nhân vật chính: Gào to thế cơ à.⤦Cả thị trấn nghe thấy tiếng rên dâm rồi đấy.
+[151]Nhân vật chính: Một con bé dâm thế này đứng ở cổng thị trấn⤦thì an ninh có mà loạn hết chứ?
+[152]Người hướng dẫn: Chào mừng quý kháách~♡⤦Đây là, Sepahan, thị trấn đấy~♡
+[153]Cô gái đổ mồ hôi, thở ra hơi nóng,⤦phơi bày bộ dạng chẳng giống NPC chút nào.
+[154]Nhưng cái kiểu cố nói thoại bằng được dù trong hoàn cảnh nào⤦vừa đáng yêu vừa dâm, kích thích dương vật thật sự.
+[155]Nhân vật chính: Không đọc thoại bằng giọng hay hơn thì⤦em không xuất tinh vào trong đâu đấy~
+[156]Người hướng dẫn: Ch-chàà~o mừng quý kháách~♡⤦Đ-đây là~♡ Á!♡ Thị trấn Sepahaan đấy~♡
+[157]Mặt vẫn không đổi nét, nhưng đỏ như gấc.⤦Chắc là hết sạch bình tĩnh rồi.
+[158]Nhân vật chính: Được chị sướng đến thế này em cũng vui lắm.⤦Em sẽ bắn ra thật nhiều.
+[159]Người hướng dẫn: Chàào mừng quý kháách!⤦Đây là thị trấn Sepahan đấy~!
+[160]Không hiểu sao cô gái gào thoại lên như đang cuống.⤦Đúng là bị thằng đàn ông mới gặp xuất tinh vào trong thì ngại thật,⤦nhưng đã dễ dàng mở chân ra thì chịu thôi.
+[161]Phía em thì từ lúc được ngó ngực là đã tới hạn rồi.⤦Trách nhiệm chia đôi 50-50, nhờ chị nhé!
+[162]Nhân vật chính: Nào, em tới đây! Chị cũng hoan nghênh em gieo giống luôn nhé.
+[163]Người hướng dẫn: Đ-đ-đ-đã quá! Chào mừng quý khááách~♡⤦Đây là, thị trấn Sepahan đấyyyy!♡
+[164]Người hướng dẫn: Đ-đã quááá~♡♡ Chààào mừng quý khááách~♡⤦Đây là thị trấn Seba-, thị, thị, thị trấn Sepahaaan đấy~♡♡
+[165]Cảm giác bắn ra gấp 5 lần bình thường…⤦Ở mấy chỗ thế này là buff nhân vật chính có tác dụng à?
+[166]Nhân vật chính: Phù…… ôm chị sướng nhất luôn!⤦Có khi là lần tuyệt nhất từ trước tới giờ!⤦Cảm ơn chị nhiều!
+[167]\n<Nhân vật chính>Mặc lại quần lót cho chị để che chỗ tinh dịch tràn ra ở cửa,⤦rồi dựng chị đứng về đúng vị trí.
+[168]\n<Nhân vật chính>Khoảng này nhỉ? Không biết có nói được tử tế không.
+[169]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy♡
+[170]Câu thoại đâu đó nghe có vẻ gợi cảm hơn, tôi cười thầm trong bụng.
+[171]Hiểu sơ cái game này rồi.⤦Tìm NPC nào làm tình được rồi làm tình thôi.
+[172]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy♡
+[173]\n<Nhân vật chính>A, xin lỗi. Ngực vẫn còn phơi ra.
+[174]Tôi đút ngực vào lại, chỉnh lại quần áo cho chị,⤦rồi lập tức đi khám phá thị trấn.
+[175]Nhân vật chính: Em xin phép thất lễ luôn nhé~⤦Người chị mềm thật đấy.
+[176]Định mở chân chị ra thì nhấc lên nhẹ tênh.⤦Ra là bọn NPC được tối ưu hóa cho việc làm tình.
+[177]Nhân vật chính: Ơ, ướt sẵn rồi cơ à.⤦Chưa làm gì mà đã thế thì lạ nhỉ~
+[178]Thợ rèn: G-gì thế? Thanh kiếm của cậu nát bét ra rồi kìa.
+[179]Nhân vật chính: Xin lỗi vì chị đã sẵn sàng thế mà em mới tới,⤦em cho vào ngay đây!
+[180]Có lẽ vì mông đầy đặn nên âm đạo trông nhỏ lại,⤦tôi dựng dương vật đâm vào.
+[181]Thợ rèn: G-g-g-gì thế!? K-kiếm của cậu nát bét ra rồi kìa!
+[182]Nhân vật chính: Uố! Bám chặt vãi ra!
+[183]Không phải âm đạo tự nó chặt, mà là kiểu nó phản ứng nhạy⤦rồi ngậm chặt lấy dương vật.
+[184]Nhân vật chính: Trái với vẻ ngoài khó gần, âm đạo chị lại thích được⤦nuông chiều nhỉ. Đúng kiểu gap moe!⤦Chiều dương vật của em luôn đi!
+[185]Thợ rèn: Gì thế~? Kiếm của cậu, nát bét ra rồi kìa……♡
+[186]Mỗi lần tôi nhấp, dâm thủy tràn ra bị ngoáy ra ngoài, nhỏ xuống sàn.⤦Nhấp kiểu gà mờ mà được sướng đến vậy…⤦chắc tôi sẽ tự mãn tới mức không giống mình mất.
+[187]Nhân vật chính: Được ôm người đẹp như chị em hạnh phúc lắm!⤦Em sẽ ghi nhớ cả đời!
+[188]Thợ rèn: Gì thế!? Kiếm của cậu nát bét ra rồi kìa~♡
+[189]Vừa làm xong nên còn dư sức tới lúc xuất tinh.⤦Chắc còn chơi được một lúc.
+[190]Đập mạnh thì thịt mông gợn sóng, dâm thật.⤦Nhịp nhấp tự nhiên nhanh dần.
+[191]Thợ rèn: Gì! Gì thế!♡ Á!♡ K-kiếm của cậu đấy!♡⤦N-nát bét ra rồi kìa~♡
+[192]Bị húc vào tử cung nên câu thoại vút lên như tiếng rên.⤦Không thấy mặt nhưng chắc chắn đỏ như cà chua.
+[193]Thợ rèn: Gì!♡ Gììì~ thế!♡ K-kiếm của cậu,⤦nát bét~♡ Nát bét ra rồi kìa~♡
+[194]Đầu gối run lẩy bẩy nhưng không có vẻ gì sắp gục.⤦Đúng là thợ rèn, sung sức thật.
+[195]Thợ rèn: Gìì thế~♡ Á! A~♡ Kiếm của cậu, nát bét⤦ra rồi kìa~♡
+[196]Hình như bên trong sâu là điểm nhạy. Húc sâu là tiếng to hẳn.⤦Tôi tập trung đánh vào đó.
+[197]Tiếng vang khắp phòng, dâm không chịu nổi. Giờ mà có khách⤦bước vào chắc tưởng đang quay phim AV.
+[198]Thợ rèn: Gìì thế!♡ Á! K-kiếm của cậu, nát!⤦Nát! Ra rồi kìa!♡
+[199]Càng làm thì âm đạo càng chặt lại.⤦Kiểu nó siết dương vật, thúc ép cho tới lúc xuất tinh.⤦Sướng kinh khủng.
+[200]Nhân vật chính: Chị muốn em xuất tinh vào trong đến thế cơ à?⤦Bỏ cả việc mà làm tình gieo giống thế này, không sợ sếp mắng à?⤦Em thì thoải mái thôi.
+[201]Nhân vật chính: Người đẹp mà bị đồn là dễ dãi thì to chuyện đấy?⤦Phải tự phòng vệ chứ.⤦Nhưng em thích chị nên không sao đâu nhỉ!
+[202]Thợ rèn: Gìì!♡ …K-kiếm của cậu…… nát bét⤦ra rồi kìa……♡
+[203]Nhân vật chính: Thị trấn cỡ vừa vừa thế này khó có cơ hội gặp gỡ⤦chứ gì? Không sao đâu, từ giờ em sẽ ghé thường xuyên, định kỳ xuất tinh⤦vào trong cho chị.
+[204]Thợ rèn: Gì!♡ G-g-gìì thế~♡ Kiếm của cậu♡ Nát bét ra rồi⤦kìa~!♡
+[205]Thấy chị vui mừng, tôi cũng vui.⤦Thật sự muốn ghé thật đấy.
+[206]Nhân vật chính: Chị muốn lên đỉnh thì cứ lên đi!⤦Em cũng sắp rồi!
+[207]Thợ rèn: Gìì thế~♡ A~♡ Kiếm của cậu,⤦nát bét ra rồi kìa~aaaaa♡
+[208]Như đã hẹn trước, cả hai chúng tôi cùng lên đỉnh một lúc.
+[209]Thợ rèn: Gìììì~♡ Gììì thế~♡⤦K-kiếm của cậu, nát bét ra rồi kìa~aaaaaa~♡♡
+[210]Phù…… mải mê nhấp như chó.⤦Thôi, không hối hận.
+[211]Làm tình kiểu quấn quýt như cặp đôi mới yêu… bình tĩnh lại thấy ngại.⤦Tại chị dâm quá nên đành chịu.⤦Em không có lỗi.
+[212]Nhân vật chính: Nếu em có chuyển nghề thành dũng sĩ,⤦em sẽ nhờ chị rèn kiếm cho! Em lại ghé nữa nhé!
+[213]Thợ rèn: Gì thế~♡ Kiếm của cậu♡ Nát bét ra rồi kìa~♡
+[214]Mái tóc ướt mồ hôi rối bù trông dâm thật. Tinh dịch còn tràn từ⤦đùi chảy xuống, thành sự kiện luôn rồi.
+[215]Nghĩ là vì mình mà người đẹp ra nông nỗi này, sướng ghê.
+[216]Tôi tụt quần lót xuống và xin phép đưa vào luôn.
+[217]Đúng là ngực bự, mỡ khắp người,⤦áp lực thịt ở âm đạo cũng dư.
+[218]Sơ: C-cầu cho hôm nay cũng là một ngày tốt lành…!
+[219]Nhân vật chính: Chị ăn gì mà có cái thân dâm thế này thế.⤦Bên trong cũng chuẩn khỏi bàn.
+[220]Sơ: Cầu cho hôm nay cũng, c-cũng là một ngày tốt lành!
+[221]Nhân vật chính: Lúc đầu còn chống cự, mới kích thích chút là đầu⤦nó đã chui vào rồi.⤦Thế này thì cứ thế đâm sâu một phát thôi.
+[222]Tôi cố tình trêu cho sốt ruột.⤦Đối với NPC thì tự dưng to gan hẳn.
+[223]Sơ: Cầu cho hôm nay cũng là một ngày tốt lành!♡
+[224]Nhân vật chính: Nào~ sắp vào hết rồi đấy~
+[225]Tôi từ từ dồn trọng lượng, xâm nhập vào sâu.⤦Khoái cảm từ từ dâng lên dương vật, bị nuốt chửng.
+[226]Sơ: C-c-c-cầu cho hôm nay cũng là m-m-m-một ngày,⤦ngày tốt lành!
+[227]Nhân vật chính: Ha ha, ngực bự quá nên từ phía sau cũng thấy nó tràn ra kìa.
+[228]Tôi cố tình nhấp thô bạo,⤦lắc mạnh cô sơ NPC.
+[229]Sơ: Cầu cho hôm nay, c-c-cũũũng~♡⤦L-là ngày tốt lành đấy~♡
+[230]Nhân vật chính: Ngực rung khiếp thật! A~, muốn nhìn từ phía trước…⤦có điện thoại thì quay được rồi.
+[231]Sơ: Cầu cho hôm nay~, á!⤦Là một ngày~ tốt lành~!
+[232]Nhân vật chính: Bình thường chị thủ dâm kiểu gì thế?⤦Ngực bự thế này thì chắc làm được nhiều trò lắm.
+[233]Sơ: Cầu cho hôm nay~ cũng~ là ngày~ tốt~ lành~ đấy~♡
+[234]Nhân vật chính: Ơ, mới thế mà đã líu hết lưỡi rồi à?⤦Mới cho vào thôi đấy.
+[235]Sơ: Cầu cho hôm nay~♡ cũng~♡ là ngày~♡⤦tốt lành~ đấy~♡
+[236]Sơ: Hôm nay~♡ h-hôôôm naaay~♡ H-hôm! Hôm!♡⤦Á! Là ngày tốt lành~♡⤦C-c-cầu cho, cho~ đấy~♡
+[237]Nhân vật chính: Gì thế, lỗi game à!? Thoại bị lỗi rồi!⤦Lỗi NPC bị động dục à?
+[238]Má, trêu kiểu này vui thật.
+[239]Âm đạo thì mềm nhũn ra như tan chảy,⤦còn dương vật của tôi thì cứ cứng lên.
+[240]Đâm vào âm đạo phòng thủ bằng 0 sướng vô cùng.⤦Giờ có thể bắn ra bất cứ lúc nào.
+[241]Sơ: Cầu cho hôm nay~♡ hôm naaay~♡ l-là ngày tốt lành đấy~♡⤦đấy~ nhé~♡
+[242]Nhân vật chính: Dù chỉ nói được mỗi câu đó thôi, cảm giác sướng của chị⤦em vẫn hiểu rõ. Chị cố gắng bao nhiêu,⤦em sẽ đáp lại bằng cách xuất tinh vào trong bấy nhiêu.
+[243]Sơ: Là ngày tốt lành!⤦C-c-cầu cho, cầu cho~ đấy~♡
+[244]Hướng về cái kết, tôi thúc nhịp nhấp nhanh hơn.⤦Muốn bắn thật nhiều, cho tiếng rên thật hay vang lên.
+[245]Nhân vật chính: Nào, em sẽ cho chị sướng thật nhiều,⤦nên chị cũng làm việc cho tử tế vào.⤦Từ nãy thoại của chị rớt mất chữ "hôm nay" rồi đấy.
+[246]Sơ: Hôm nay! H-h-h-hôm nay luôn!⤦Là ngày tốt, tốt… cầu cho là ngày tốt~♡
+[247]Nhân vật chính: Vẫn còn sai đấy, không đọc cho đàng hoàng là⤦em không xuất tinh vào trong đâu~ Nào, nói lại lần nữa.
+[248]Sơ: Hôm naaay, á! C-cầu cho là một ngày tốt lành!
+[249]Nhân vật chính: Vẫn sai đấy. Với lại nhỏ tiếng nữa.⤦Lấy hơi từ bụng mà nói to lên.
+[250]Sơ: Hôm naaay! L-là ngày~ tốt!⤦C-cầu cho!! Cầu cho đấy~!
+[251]Nhân vật chính: Ồ~ được đấy, được đấy.
+[252]Sơ: C-cầu cho hôm nay cũng, là ngày tốt……♡
+[253]Sơ: Cầu cho hôm nay cũng là ngày tốt lành!!♡
+[254]Sơ: Cầu cho hôm nay~♡♡ cũng là ngày tốt~♡♡⤦đấy~♡♡
+[255]Tôi lập tức vòng ra trước mặt NPC, lấy cặp bự làm của để sóc dương vật.
+[256]Nhân vật chính: Chị từng thấy đàn ông sóc dương vật chưa?
+[257]Sóc ngay sát mặt mà NPC không thèm chớp mắt, đứng im.
+[258]Được sóc ở cái ghế hạng nhất nhìn thẳng xuống cặp ngực bự, đỉnh vãi.
+[259]Nhân vật chính: Dương vật vừa nằm trong âm đạo chị đấy,⤦chị cứ nhìn thỏa thích.
+[260]Sơ: Cầu cho hôm nay~♡ cũng là ngày tốt~ lành~♡
+[261]Bầu ngực ướt đầy mồ hôi dâm thật. Và bự nữa.⤦Bia to thì dễ nhắm, đỡ ghê.
+[262]Tôi nhắm vào cô NPC không chút kháng cự, bắn tinh phóng khoáng.
+[263]Sơ: Hôm nay… hôm nay cũng là ngày tốt……♡⤦Cầu cho là ngày tốt~♡
+[264]Bị bắn lên người mà rên mê mẩn thế, trong ngoài đều dâm hết chỗ nói.
+[265]Nhân vật chính: Bắn lên ngực bự là giấc mơ của em.⤦Thế là mơ thành thật rồi.
+[266]Nhân vật chính: Đây là quà tặng chị đấy,⤦nên em để nguyên không lau đâu.
+[267]Sơ: Cầu cho hôm nay cũng là một ngày tốt lành♡
+[268]Bỏ lại cô sơ trên ướt dưới nhớp đầy nước, tôi rời nhà thờ.
+[269]Đúng là đã thành một ngày tốt lành thật. Ừ, chắc chắn.
+[270]Xạ thủ: T-tôi ghét bị chú ý! Đừng nói to thế⤦được không.
+[271]Nhân vật chính: Chị lùn mà dễ thương ghê.⤦Âm đạo cũng nhỏ nhắn chặt khít.
+[272]Vật lạ xâm nhập, âm đạo vội tiết dâm thủy.⤦Nhờ thế mà đâm sâu một mạch dễ dàng.
+[273]Xạ thủ: T-tôi! T-tôi ghét bị chú ý!⤦Á! Đừng nói to thế được không!
+[274]Nhân vật chính: Đây là cửa tử cung đấy~ chị có biết không?
+[275]Sơ: Ghét bị chú ý, g-ghét lắm!⤦Đừng, nói to thế được không…….
+[276]Nhân vật chính: Sướng thì rên cho tử tế vào nhé?⤦Đàn ông đang cố nhấp rồi đấy, phải đáp lại tương xứng chứ.⤦Đi nhờ miễn phí là không được đâu~
+[277]Nhân vật chính: Nào~ không thật thà là không được đàn ông thích đâu!⤦Nhảy tưng tưng như thỏ đi!
+[278]Xạ thủ: T-t-tôi ghét bị chú ý!! Á!⤦Aa! Đừng nói to thế~!
+[279]Nhân vật chính: Hả? Sai thoại rồi! Nào, nói lại!
+[280]Tôi vỗ vào mông, cơ thể cô NPC giật nảy.
+[281]Xạ thủ: G-ghét bị chú ý.⤦Á, đừng, đ-đừng nói to được không.
+[282]A, muốn mau làm cái mặt tỉnh bơ kia méo đi quá.
+[283]Xạ thủ: Ghét bị chú ý…… đừng nói to,⤦được không.
+[284]Nhân vật chính: Không hòa theo lúc có thể là bị bỏ lại phía sau đấy.⤦Làm tình là việc chung mà~
+[285]Ở thế giới thật thì chắc phải theo đối phương, từ từ xem tình hình…⤦nhưng em chẳng biết đâu.⤦Cứ thế mà húc ầm ầm.
+[286]Xạ thủ: T-tôi! T-t-tôi ghét bị chú ý lắm!♡ Á!⤦Aaa đừng nói to thế được không~!
+[287]Nhân vật chính: Ồ, bắt đầu sướng lên rồi à?⤦Cứ đà này mà tới luôn!
+[288]Cảm giác cạy mở bên trong ấy không chịu nổi.⤦Muốn cày thật sâu, rồi xuất tinh vào chỗ sâu nhất.
+[289]Xạ thủ: Ghét, ghét bị chú ý lắm!⤦Đừng nói, to thế được không~?
+[290]Nhân vật chính: Giọng bắt đầu nghe gợi cảm rồi nhỉ.⤦Muốn thân với dương vật thì cứ lên giọng thêm nữa cũng được.
+[291]Xạ thủ: Ghét, ghét bị chú ý lắm!⤦Đừng nói, to thế được không~?
+[292]Tôi rút ra tới mức sắp tuột hẳn thì dừng lại.
+[293]Để nguyên trong trạng thái cửa bị banh ra, thế này chắc khó chịu lắm.⤦Nào, phản ứng xem?
+[294]Xạ thủ: T-tôi… ghét bị chú ý lắm~♡⤦Đừng… nói to, được không~……♡
+[295]Nhân vật chính: Sao thế, rên cái giọng nũng nịu thế.
+[296]Xạ thủ: Ghét, ghét bị chú ý lắm~♡♡⤦Đừng… nói to…… đ-đừng nói to được không~♡
+[297]Nhân vật chính: Em có phải muốn chơi xỏ gì đâu?⤦Ý là nếu chị không thích thì thôi cũng được…
+[298]Xạ thủ: T-tôi! Ghét bị chú ý lắm~♡⤦Đừng nói to, được không~!♡
+[299]Nhân vật chính: Nịnh đầm đìa luôn, cũng có chỗ dễ thương ghê!⤦Chịu rồi!
+[300]Tôi đâm mạnh dương vật vào tới tận gốc.
+[301]Xạ thủ: !! T-t-t-t-tôi ghét bị chú ý!!⤦Á… a……! Đừng nói to, được không~!♡
+[302]Nhân vật chính: Hơi quá khích rồi đấy.⤦Háng em ướt nhẹp ra rồi đây này w
+[303]Xạ thủ: Ghét bị chú ý~♡ ghét lắm~♡ Á!♡⤦Đừng nói, t-to, đừng nói to được không~♡
+[304]Nhân vật chính: Rồi rồi, em sẽ xuất tinh vào trong đàng hoàng~
+[305]Không biết là hiểu chữ "xuất tinh vào trong" hay chỉ là linh cảm,⤦mà âm đạo dính chặt lấy dương vật. Nhấp nặng hơn, cứ như bị vắt kiệt.
+[306]Xạ thủ: Ghét bị chú ý!, hả~♡ hự, a~♡ ghét lắm~♡⤦Á, á, đừng nói to, đừng nói to được không~♡
+[307]Nhân vật chính: Cái người nói to là chị chứ ai!⤦Loạn hết cả lên rồi.
+[308]Xạ thủ: Ghét!♡ g-g-ghét bị chú ý!♡ Ghét lắm~♡⤦A… a~, aa~…♡ đừng, đ-ừng……ừ~♡
+[309]Nhân vật chính: Nói tới hết đi! Muốn được xuất tinh vào trong chứ gì?
+[310]Xạ thủ: T-tôi……♡ ghét bị chú ý lắắắm~♡ ghét lắm~♡⤦Á!♡ đừng chú ý quá~……♡
+[311]Xạ thủ: Á, aaaa~♡ đừng chú ý quá~♡⤦đ-đừng chú ý, được không~aaaa~♡♡♡♡
+[312]Xạ thủ: G-g-g-g-ghét bị chú ý lắắắắm~♡♡⤦a, đừng chú ý quá, được không~aaaaaaaaaa~♡♡
+[313]Nhân vật chính: A~, để tràn ra là không được đâu nha.⤦Kết thúc sơ sài quá.
+[314]Xạ thủ: Ghét bị chú ý~♡ ghét lắm~♡ đừng,⤦đừng chú ý quá được không~♡
+[315]Nhân vật chính: Nằm đó phơi nguyên chỗ ấy ra là có người tới giúp thôi.⤦Nếu đàn ông tìm thấy thì làm thêm hiệp nữa nhé.
+[316]Xạ thủ: Ghét bị chú ý lắm……♡ đừng… chú ý⤦quá được không~……♡
+[317]Lần sau gặp chắc nghề của cô ta đổi từ "xạ thủ" mất.
+[318]Tôi cười thầm và kéo khóa quần lên.
+[319]……Thế là gặp hết mấy NPC đáng chú ý rồi nhỉ.
+[320]Tự dưng thấy như cái kết đang tới gần.⤦Chắc mình sẽ quay về thế giới thật.
+[321]Làm tình với gái không biết tên hóa ra cũng không tệ.
+[322]Phù, làm xong một việc là đói bụng. Đi nhé~.
+[323]THANK YOU FOR PLAYING!⤦Sẽ về màn hình chính.⤦Lưu lại rồi chơi tiếp không?
+[324]Có
+[325]Không
+[326]Ôi chà, thử bắt chuyện với người hướng dẫn ở giữa thị trấn trước xem.
+[327]Nhân vật chính: Sự kiện có thứ tự à. Cứ ngoan ngoãn nghe theo vậy.
+[328]Ôi chà, thử bắt chuyện với người hướng dẫn ở giữa thị trấn trước xem.
+[329]Nhân vật chính: Sự kiện có thứ tự à. Cứ ngoan ngoãn nghe theo vậy.
+[330]Ôi chà, thử bắt chuyện với người hướng dẫn ở giữa thị trấn trước xem.
+[331]Nhân vật chính: Sự kiện có thứ tự à. Cứ ngoan ngoãn nghe theo vậy.
+[332]\n<Chó>Gâu gâu
+[333]\n<Chó>Gâu! Gâu!
+[334]\n<Chó>Gâu gâu!!
+[335]\n<Chó>Gâu gâu!! Gâu gâu!!
+[336]\n<Chó>Đi dạo vui thật đấy gâu
+[337]\n<Nhân vật chính>Con chó này thì không làm tình được nhỉ.
+[338]Hả!? Đây… đây là đâu?
+[339]Hình như mình định chơi cái game mua giảm giá rồi ngất đi thì phải…….
+[340]Thôi, trước hết cứ thử nói chuyện với ai đó xem sao.
+[341]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[342]\n<Nhân vật chính>A, xin lỗi. Em mới bắt đầu game nên chưa hiểu lắm….
+[343]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[344]\n<Nhân vật chính>Từ giờ em nên làm gì thì ổn ạ?
+[345]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[346]Là NPC nên chỉ nói được câu định sẵn à.⤦Bắt chuyện vài lần xem có đổi thoại không nhỉ?
+[347]……Không được. Chỉ nói đúng một câu.
+[348]\n<Nhân vật chính>Chị đẹp thật. Quần lót màu gì thế?
+[349]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[350]\n<Nhân vật chính>Chị có người yêu chưa? Cho em xem ngực được không?
+[351]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[352]Không phủ nhận tức là OK nhỉ.⤦Trong lòng run run, tôi liều kéo áo xuống.
+[353]\n<Nhân vật chính>Hự……!
+[354]Bầu ngực mềm mại chẳng hợp gì với cái thế giới phi thực này lòi ra. Núm vú cũng có đầy đủ….
+[355]Đối mặt bất ngờ với bộ ngực thật của một cô gái,⤦tôi thấy phần dưới bụng cứng vọt lên.
+[356]\n<Người hướng dẫn>Chào mừng nhé, đây là thị trấn Sepahan đấy.
+[357]Ơ, được à? Có vẻ gì là khó chịu đâu. Giữa thị trấn⤦đông người qua lại thế này. Thật sự xông vào được không?
+[358]Bị cái cảm giác toàn năng từ trên trời rơi xuống chi phối,⤦tôi đè ngửa một người dân làng chẳng quen biết.
+[359]Xem lại sự kiện với người hướng dẫn?
+[360]Có
+[361]Không
+[362]\n<Xạ thủ>Tôi ghét bị chú ý,⤦đừng nói to được không.
+[363]Oan thật. Chỉ bắt chuyện có chút thôi mà.
+[364]Có cây cung để đó, chắc là mạo hiểm giả gì đấy.⤦Gương mặt trung tính, thân hình kiểu "tôi chơi thể thao".
+[365]\n<Xạ thủ>Tôi ghét bị chú ý,⤦đừng nói to được không.
+[366]\n<Nhân vật chính>À, vâng. Thái độ láo thế thì⤦em cũng làm mấy trò thất lễ đấy~.
+[367]Tôi mượn một mũi tên, cẩn thận rạch toạc vải trước ngực.
+[368]\n<Nhân vật chính>Có ngực đàng hoàng mà. Không phải đàn ông thì may.
+[369]\n<Xạ thủ>Tôi ghét bị chú ý,⤦đừng nói to được không.
+[370]Bầu ngực đẹp dáng lòi ra từ chỗ áo rách.⤦Tiện thể còn thơm nữa…….
+[371]\n<Nhân vật chính>Chị giữ áo để lộ cặp ngực dễ thương ra⤦được không? A~, đẹp ghê!
+[372]Tôi chỉnh tư thế cho đẹp,⤦hí hoáy chuẩn bị "thằng nhỏ".
+[373]\n<Xạ thủ>Tôi ghét bị chú ý,⤦đừng nói to được không.
+[374]\n<Nhân vật chính>Mặt dễ thương mà cứ làm thái độ lạnh nhạt là⤦đàn ông chạy hết đấy. Có đủ đồ rồi mà phí quá~
+[375]Tôi mở chân cô ra và xé toạc quần bó. Âm đạo hồng hồng hơi ướt,⤦mùi ngai ngái kích thích vô cùng.
+[376]\n<Nhân vật chính>Học xem làm sao để giao tiếp cho sướng đi nhé~.⤦Đây là kỹ năng sống đấy~
+[377]Tôi cho cô ngồi lên người theo tư thế cưỡi. NPC không tự động được nên⤦tôi tìm tư thế dễ húc từ dưới.
+[378]Xem lại sự kiện với xạ thủ?
+[379]Có
+[380]Không
+[381]\n<Lữ khách>Không dám nói to đâu, nhưng mà⤦\} ở nhà thờ có một cặp ngực to khủng khiếp!!!⤦Nghe nói có một cô sơ cực kỳ gợi cảm đấy!
+[382]Vừa nãy em chào hỏi rồi nên trong bụng chị giờ có cả Chúa Giê-su đấy.⤦Đùa thôi.
+[383]Hừm…… vậy để xem cặp ngực bự đó chơi được tới đâu.
+[384]\n<Nhân vật chính>\}Cảm ơn nhé!
+[385]\n<Thợ rèn>Gì thế, kiếm của cậu nát bét ra rồi kìa.
+[386]\n<Nhân vật chính>Ơ? Kiếm? Em có cầm đâu.
+[387]\n<Thợ rèn>Gì thế, kiếm của cậu nát bét ra rồi kìa.
+[388]Đúng kiểu nhân vật ở lò rèn,⤦lặp lại đúng một câu dứt khoát.⤦Mà em vốn không hợp với mấy người khó gần…….
+[389]Tôi nhìn chằm chằm mặt qua quầy. Ánh mắt dữ thật,⤦nhưng có vẻ nếu thân rồi thì sẽ chăm sóc mình.
+[390]Tôi vòng ra sau, ngắm khắp người. Bị làm mấy trò khả nghi thế này⤦mà NPC vẫn không rời cái việc đứng tiếp khách.
+[391]Mà nói gì thì nói…… mông đẹp thật.
+[392]Sờ vào chắc không bị đánh đâu nhỉ?⤦Không, game này làm gì có cái đó.⤦Tôi rón rén vuốt bờ mông đẹp dáng.
+[393]\n<Thợ rèn>Gì thế? Kiếm của cậu nát bét ra rồi kìa.
+[394]Uồ, cái sự cân bằng giữa cơ và mỡ này hoàn hảo thật.⤦Săn chắc mà lại mịn màng.
+[395]Mông đầy thịt thế mà eo vẫn thon,⤦đúng cái thân hình nóng bỏng hiếm có.
+[396]Cái thân hình quyến rũ mà sống bình thường thì chẳng đời nào gặp được,⤦lúc nhận ra thì tôi đã chìm vào nó rồi.
+[397]Xem lại sự kiện với thợ rèn?
+[398]Có
+[399]Không
+[400]\n<Người dân>(Cái tiếng lúc nãy, là cái gì thế nhỉ)
+[401]\n<Người dân>Cái cuốc này 40\g á!?⤦……Hời thật đấy.
+[402]\n<Sơ>Cầu cho hôm nay cũng là một ngày tốt lành.
+[403]\n<Nhân vật chính>V-ngực bự…!!
+[404]Đã quen nói mấy câu sàm sỡ một cách đường hoàng,⤦tôi kinh ngạc vì cặp ngực quá khổ.
+[405]\n<Sơ>Cầu cho hôm nay cũng là một ngày tốt lành.
+[406]\n<Nhân vật chính>Thì đấy, được chiêm ngưỡng cặp bự thế này thì ngày nào chả tốt lành.⤦Chắc ai cũng tới để xem ngực chị chứ gì.
+[407]Đối với mấy câu thất lễ hết sức,⤦cô NPC vẫn tươi cười không ngớt.
+[408]\n<Nhân vật chính>Từ chỗ xẻ tà thấy nguyên cả đùi,⤦phá hoại thuần phong nhà thờ ghê quá~
+[409]Mặt bẹt bẹt đúng kiểu nhân vật phụ,⤦càng làm cặp ngực bự nổi bật hơn…
+[410]\n<Nhân vật chính>Thân hình dâm thế này chắc hay bị sàm sỡ lắm chứ gì.⤦Kiểu như thế này này…….
+[411]Tôi dán sát từ phía sau, thử bóp cặp ngực bự.⤦N-nặng thật….
+[412]\n<Sơ>Cầu cho hôm nay… cũng là một ngày tốt lành.
+[413]\n<Nhân vật chính>Chị mà dấn thân làm mấy trò dâm thì⤦chắc chắn là ngày tốt lành luôn.
+[414]Xem lại sự kiện với sơ?
+[415]Có
+[416]Không
+[417]\n<Võ sĩ>Thợ rèn ở thị trấn này giỏi tay nghề lắm đó.⤦Có điều miệng hơi khó nghe, con gái gì mà dữ vậy nghen!⤦Vất vả lắm tôi mới nhờ được rèn cái băng trán sắt của mình đó nghen!
+[418]Dương vật của em cũng được chị rèn cho đấy.⤦Cảm ơn nhiều nghen.
+[419]Con gái gì mà dữ, tức là nữ rồi.⤦Tốt, thế là làm tình được.

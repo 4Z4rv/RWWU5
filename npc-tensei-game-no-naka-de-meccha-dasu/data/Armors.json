@@ -1,0 +1,5 @@
+[
+null,
+{"id":1,"atypeId":0,"etypeId":4,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":0,"name":"-----Giáp (giáp nhẹ)-----","price":0,"params":[0,0,0,1,0,0,0,0],"note":""},
+{"id":2,"atypeId":3,"description":"【Giáp nhẹ】Áo vải thoáng khí.","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":135,"name":"Áo vải","price":100,"params":[0,0,0,5,0,0,0,0],"note":""}
+]
